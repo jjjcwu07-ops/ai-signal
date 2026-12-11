@@ -1,0 +1,1493 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Signal · 2026-12-11</title>
+  <style>
+    @font-face {
+      font-family: 'SHSCN';
+      src: url('SourceHanSansCN-Regular.otf') format('opentype');
+      font-weight: 400;
+    }
+    @font-face {
+      font-family: 'SHSCN';
+      src: url('SourceHanSansCN-Medium.otf') format('opentype');
+      font-weight: 500;
+    }
+    @font-face {
+      font-family: 'SHSCN';
+      src: url('SourceHanSansCN-Bold.otf') format('opentype');
+      font-weight: 700;
+    }
+    @font-face {
+      font-family: 'SHSCN';
+      src: url('SourceHanSansCN-Heavy.otf') format('opentype');
+      font-weight: 900;
+    }
+
+    /* ─── Quote of the Day ─── */
+    .qotd-wrap {
+      border: 2px solid var(--black);
+      border-radius: 4px;
+      box-shadow: 4px 4px 0 var(--black);
+      background: var(--black);
+      padding: 32px 40px;
+      margin: 32px 0 24px;
+    }
+    .qotd-label {
+      font-size: 11px;
+      font-weight: 900;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--orange);
+      margin-bottom: 16px;
+    }
+    .qotd {
+      font-size: clamp(20px, 2.4vw, 30px);
+      font-weight: 700;
+      line-height: 1.5;
+      color: #fff;
+      border: none;
+      margin: 0 0 14px;
+      padding: 0;
+    }
+    .qotd-attr {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--orange);
+      letter-spacing: 0.04em;
+    }
+    /* ─── Editorial + Tags ─── */
+    .editorial-row {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 0;
+      border: 2px solid #373a3e;
+      box-shadow: 4px 4px 0 #373a3e;
+      margin-bottom: 28px;
+      background: #373a3e;
+    }
+    .editorial-box {
+      background: var(--orange-pale);
+      padding: 22px 26px;
+    }
+    .tags-box {
+      background: var(--white);
+      padding: 22px 26px;
+      min-width: 260px;
+      border-left: 2px solid #373a3e;
+    }
+    .editorial-label {
+      font-size: 10px;
+      font-weight: 900;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--ink3);
+      margin-bottom: 10px;
+    }
+    .editorial-text {
+      font-size: 14px;
+      font-weight: 500;
+      line-height: 1.8;
+      color: var(--ink);
+    }
+    .tags-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .tag {
+      display: inline-block;
+      border: 2px solid #373a3e;
+      border-radius: 3px;
+      padding: 4px 12px;
+      font-size: 12px;
+      font-weight: 700;
+      background: #fff;
+      box-shadow: 2px 2px 0 #000;
+      cursor: default;
+    }
+    .tag:hover { background: var(--orange); }
+    /* ─── Reset ─── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    ::selection { background: var(--orange); color: var(--black); }
+    ::-moz-selection { background: var(--orange); color: var(--black); }
+
+    /* ─── Tokens ─── */
+    :root {
+      --bg:        #f4f3ef;
+      --white:     #fffffe;
+      --black:     #373a3e;
+      --ink:       #1a1a1a;
+      --ink2:      #3d3d3d;
+      --ink3:      #777777;
+      --ink4:      #aaaaaa;
+      --lime: #ff8a00; --orange: #ff8a00;
+      --lime-pale: #fff0d4; --orange-pale: #fff0d4;
+      --yellow:    #fde047;
+      --border:    2px solid #373a3e;
+      --shadow:    4px 4px 0 #373a3e;
+      --shadow-sm: 2px 2px 0 #373a3e;
+      --shadow-lg: 6px 6px 0 #373a3e;
+      --rule:      1px solid #373a3e;
+      --rule-lt:   1px solid #ddd;
+      --gap:       20px;
+      --ff: 'SHSCN', 'Helvetica Neue', Arial, sans-serif;
+      --ff-title: 'SHSCN', 'Helvetica Neue', Arial, sans-serif;
+    }
+
+    html { background: #e8d5b0; scroll-behavior: smooth; }
+
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--ff);
+      font-size: 15px;
+      line-height: 1.75;
+      max-width: 1200px;
+      margin: 40px auto;
+      border: 3px solid var(--black);
+      box-shadow: 8px 8px 0 var(--black);
+    }
+
+    /* ══════════════════════════════════
+       MASTHEAD
+    ══════════════════════════════════ */
+    .masthead {
+      background: var(--white);
+      border-bottom: 3px solid var(--black);
+      padding: 0;
+    }
+
+    .mast-top {
+      display: flex;
+      align-items: stretch;
+      justify-content: space-between;
+      border-bottom: 2px solid var(--black);
+    }
+
+    .mast-top-left {
+      padding: 8px 18px;
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--ink3);
+      border-right: 2px solid var(--black);
+      display: flex;
+      align-items: center;
+    }
+
+    .mast-top-right {
+      padding: 8px 18px;
+      font-size: 10.5px;
+      color: var(--ink3);
+      text-align: right;
+      line-height: 1.6;
+      display: flex;
+      align-items: center;
+    }
+
+    .mast-title-row {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: center;
+      padding: 16px 24px;
+      gap: 0;
+    }
+
+    .mast-vol {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink3);
+      line-height: 1.5;
+    }
+
+    .mast-name {
+      text-align: center;
+      font-size: clamp(38px, 6.5vw, 72px);
+      font-weight: 900;
+      font-family: var(--ff-title);
+      letter-spacing: 0.04em;
+      line-height: 1.1;
+      color: var(--ink);
+    }
+
+    .mast-name .hi {
+      /* lime underline on the accent word */
+      display: inline;
+      background: var(--orange);
+      padding: 0 4px;
+    }
+
+    .mast-right-col {
+      text-align: right;
+      font-size: 11px;
+      color: var(--ink3);
+      line-height: 1.6;
+    }
+
+    /* nav strip */
+    .mast-nav {
+      background: var(--black);
+      color: var(--white);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0;
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .mast-nav a,
+    .mast-nav span {
+      padding: 7px 18px;
+      border-right: 1px solid #444;
+      color: inherit;
+      text-decoration: none;
+      cursor: pointer;
+      position: relative;
+      transition: background 0.25s, color 0.25s, box-shadow 0.25s;
+    }
+    .mast-nav a:last-child,
+    .mast-nav span:last-child { border-right: none; }
+    .mast-nav a:hover { background: #4a4d52; }
+    .mast-nav a.active,
+    .mast-nav span.active {
+      background: var(--orange);
+      color: var(--black);
+      font-weight: 900;
+      box-shadow: inset 0 -3px 0 var(--black);
+    }
+
+    /* ══════════════════════════════════
+       LEAD BANNER
+    ══════════════════════════════════ */
+    .lead-banner {
+      background: var(--orange);
+      border-bottom: 3px solid var(--black);
+      padding: 28px 32px 24px;
+    }
+
+    .lead-kicker {
+      font-size: 10px;
+      font-weight: 900;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--ink);
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .lead-kicker::before {
+      content: '';
+      display: inline-block;
+      width: 20px;
+      height: 3px;
+      background: var(--black);
+    }
+
+    .lead-headline {
+      font-size: clamp(22px, 3.2vw, 38px);
+      font-weight: 900;
+      font-family: var(--ff-title);
+      line-height: 1.25;
+      letter-spacing: 0.01em;
+      color: var(--black);
+      margin-bottom: 16px;
+      max-width: 860px;
+    }
+
+    .lead-deck {
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--ink2);
+      max-width: 680px;
+      line-height: 1.55;
+    }
+
+    /* ══════════════════════════════════
+       PAGE BODY
+    ══════════════════════════════════ */
+    .page {
+      padding: 0 28px 44px;
+      background: var(--bg);
+    }
+
+    /* ── Section header bar ── */
+    .sec-bar {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin: 28px 0 20px;
+      border-top: 3px solid var(--black);
+      border-bottom: 2px solid var(--black);
+      padding: 6px 0;
+      scroll-margin-top: 48px;
+      transition: border-color 0.3s, box-shadow 0.3s;
+    }
+    .sec-bar.highlight {
+      border-top-color: var(--orange);
+      box-shadow: 0 -3px 0 var(--orange);
+    }
+
+    .sec-tag {
+      background: var(--black);
+      color: var(--white);
+      font-size: 10px;
+      font-weight: 900;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      flex-shrink: 0;
+    }
+
+    .sec-tag.lime {
+      background: var(--black);
+      color: var(--orange);
+    }
+
+    .sec-title {
+      font-size: 13px;
+      font-weight: 900;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--ink);
+    }
+
+    .sec-count {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ink4);
+      font-family: 'Courier New', monospace;
+      margin-left: auto;
+    }
+
+    /* ══════════════════════════════════
+       COLUMN GRIDS
+    ══════════════════════════════════ */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 0;
+      border: 2px solid var(--black);
+      background: var(--black); /* gap color */
+    }
+
+    .grid-2-1 {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 0;
+      border: 2px solid var(--black);
+      background: var(--black);
+    }
+
+    .gcol {
+      background: var(--white);
+      padding: 28px 24px;
+      /* columns separated by 2px black gap via grid background */
+    }
+    .gcol + .gcol {
+      margin-left: 2px;
+    }
+
+    /* second row of 3 */
+    .grid-3-row2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 0;
+      border: 2px solid var(--black);
+      border-top: none;
+      background: var(--black);
+      margin-top: 2px; /* visual separation from row above inside same outer border, reuse border */
+    }
+
+    /* span helpers */
+    .span-2 { grid-column: span 2; }
+    .span-3 { grid-column: span 3; }
+
+    /* ══════════════════════════════════
+       ARTICLE CARD — inside a gcol
+    ══════════════════════════════════ */
+    .art-kicker {
+      font-size: 9.5px;
+      font-weight: 900;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--ink3);
+      margin-bottom: 5px;
+    }
+
+    .art-hed {
+      font-size: 18px;
+      font-weight: 700;
+      font-family: var(--ff-title);
+      line-height: 1.35;
+      letter-spacing: 0.01em;
+      color: var(--ink);
+      margin-bottom: 10px;
+    }
+    .art-hed.lg { font-size: 22px; }
+    .art-hed.sm { font-size: 15px; }
+
+    .art-deck {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--ink2);
+      line-height: 1.5;
+      margin-bottom: 8px;
+      font-style: italic;
+    }
+
+    .byline {
+      font-size: 10px;
+      font-weight: 900;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--ink3);
+      margin-bottom: 10px;
+      padding-bottom: 8px;
+      border-bottom: var(--rule);
+    }
+
+    .byline .handle {
+      font-weight: 500;
+      font-style: italic;
+      text-transform: none;
+      letter-spacing: 0;
+      color: var(--ink4);
+    }
+
+    .byline .ts {
+      font-size: 9.5px;
+      font-weight: 400;
+      color: var(--ink4);
+      margin-left: 4px;
+    }
+
+    .art-body {
+      font-size: 14px;
+      color: var(--ink2);
+      line-height: 1.8;
+    }
+
+    .art-divider {
+      border: none;
+      border-top: var(--rule-lt);
+      margin: 14px 0;
+    }
+
+    /* ── Tweet original block ── */
+    .tweet-orig {
+      border: 2px solid var(--black);
+      background: var(--bg);
+      padding: 10px 12px;
+      margin: 10px 0;
+      font-size: 12.5px;
+      color: var(--ink3);
+      line-height: 1.6;
+      font-style: italic;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .tweet-orig a {
+      display: block;
+      margin-top: 6px;
+      font-size: 10px;
+      font-style: normal;
+      font-weight: 900;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--ink4);
+      text-decoration: none;
+    }
+    .tweet-orig a:hover { text-decoration: underline; }
+
+    /* ── Pull quote ── */
+    .pull {
+      border-top: 3px solid var(--black);
+      border-bottom: 3px solid var(--black);
+      padding: 10px 0;
+      margin: 14px 0;
+    }
+    .pull p {
+      font-size: 14.5px;
+      font-weight: 900;
+      line-height: 1.3;
+      letter-spacing: -0.01em;
+      color: var(--ink);
+    }
+
+    /* ── Summary box ── */
+    .sumbox {
+      border: 2px solid var(--black);
+      background: var(--white);
+      box-shadow: var(--shadow-sm);
+      padding: 9px 12px;
+      margin: 10px 0;
+    }
+    .sumbox .lbl {
+      font-size: 9px;
+      font-weight: 900;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--ink3);
+      margin-bottom: 4px;
+      padding-bottom: 4px;
+      border-bottom: 1px solid #ddd;
+    }
+    .sumbox p {
+      font-size: 12.5px;
+      color: var(--ink);
+      line-height: 1.6;
+    }
+
+    /* highlight sumbox */
+    .sumbox.lime {
+      background: var(--orange-pale);
+      border-left: 3px solid var(--orange);
+      border-color: var(--black);
+    }
+    .sumbox.lime .lbl { border-bottom-color: rgba(0,0,0,0.15); color: var(--ink2); }
+    .sumbox.lime p { color: var(--ink); }
+
+    /* ── Engagement ── */
+    .engage {
+      display: flex;
+      gap: 12px;
+      margin-top: 8px;
+      font-size: 10px;
+      color: var(--ink4);
+      font-family: 'Courier New', monospace;
+      font-weight: 700;
+    }
+
+    /* ── Inline code ── */
+    code {
+      font-family: 'Courier New', monospace;
+      font-size: 12px;
+      background: var(--orange-pale);
+      padding: 1px 5px;
+      border: 1px solid var(--black);
+      font-weight: 700;
+    }
+
+    /* ══════════════════════════════════
+       FEATURE / PODCAST
+    ══════════════════════════════════ */
+    .feature-wrap {
+      border: 2px solid var(--black);
+      box-shadow: var(--shadow-lg);
+      margin-top: 0;
+      background: var(--white);
+    }
+
+    .feature-hero {
+      background: var(--orange-pale);
+      border-bottom: 2px solid var(--black);
+      padding: 24px 24px 20px;
+    }
+
+    .feat-kicker {
+      font-size: 10px;
+      font-weight: 900;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--ink2);
+      margin-bottom: 8px;
+    }
+
+    .feat-hed {
+      font-size: clamp(20px, 3vw, 30px);
+      font-weight: 900;
+      letter-spacing: -0.03em;
+      line-height: 1.08;
+      color: var(--black);
+      margin-bottom: 10px;
+    }
+
+    .feat-deck {
+      font-size: 14px;
+      font-weight: 500;
+      font-style: italic;
+      color: var(--ink2);
+      line-height: 1.5;
+      max-width: 680px;
+    }
+
+    .feature-body-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 0;
+      background: var(--black);
+      align-items: start;
+    }
+
+    .feat-main {
+      background: var(--white);
+      padding: 22px 22px 22px 24px;
+      max-height: 560px;
+      overflow-y: auto;
+      scrollbar-width: thin;
+      scrollbar-color: var(--orange) var(--bg);
+    }
+    .feat-main::-webkit-scrollbar { width: 6px; }
+    .feat-main::-webkit-scrollbar-track { background: var(--bg); }
+    .feat-main::-webkit-scrollbar-thumb { background: var(--orange); border-radius: 3px; }
+
+    .feat-sidebar {
+      background: var(--bg);
+      padding: 22px 20px;
+      margin-left: 2px;
+      max-height: 560px;
+      overflow-y: auto;
+      scrollbar-width: thin;
+      scrollbar-color: var(--orange) var(--bg);
+    }
+    .feat-sidebar::-webkit-scrollbar { width: 6px; }
+    .feat-sidebar::-webkit-scrollbar-track { background: var(--bg); }
+    .feat-sidebar::-webkit-scrollbar-thumb { background: var(--orange); border-radius: 3px; }
+
+    .feat-body {
+      font-size: 13.5px;
+      color: var(--ink2);
+      line-height: 1.7;
+      margin-bottom: 14px;
+    }
+
+    .feat-body .drop::first-letter {
+      font-size: 3.5em;
+      font-weight: 900;
+      float: left;
+      line-height: 0.8;
+      margin-right: 5px;
+      margin-top: 5px;
+      color: var(--black);
+      background: var(--orange);
+      padding: 0 3px;
+    }
+
+    .feat-pull {
+      border-top: 3px solid var(--black);
+      border-bottom: 3px solid var(--black);
+      padding: 10px 0;
+      margin: 16px 0;
+    }
+    .feat-pull p {
+      font-size: 16px;
+      font-weight: 900;
+      line-height: 1.25;
+      color: var(--ink);
+      letter-spacing: -0.02em;
+    }
+
+    /* keypoints sidebar */
+    .kp-header {
+      font-size: 9.5px;
+      font-weight: 900;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--ink3);
+      margin-bottom: 14px;
+      padding-bottom: 6px;
+      border-bottom: 2px solid var(--black);
+    }
+
+    .kp {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 14px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid #ccc;
+    }
+    .kp:last-of-type { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+
+    .kp-n {
+      font-size: 30px;
+      font-weight: 900;
+      line-height: 1;
+      color: #ccc;
+      font-family: 'Courier New', monospace;
+      flex-shrink: 0;
+      width: 26px;
+    }
+
+    .kp-t {
+      font-size: 12.5px;
+      color: var(--ink2);
+      line-height: 1.6;
+    }
+    .kp-t strong { color: var(--ink); font-weight: 700; }
+
+    .feat-meta {
+      font-size: 10px;
+      color: var(--ink4);
+      line-height: 1.7;
+      border-top: 2px solid var(--black);
+      padding-top: 12px;
+      margin-top: 14px;
+    }
+    .feat-meta strong { color: var(--ink3); font-weight: 700; }
+    .feat-meta a { color: inherit; }
+    .feat-meta a:hover { text-decoration: underline; }
+
+    /* ══════════════════════════════════
+       FOOTER
+    ══════════════════════════════════ */
+    .site-footer {
+      background: var(--black);
+      color: var(--white);
+      padding: 18px 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .footer-motto {
+      font-size: 14px;
+      font-weight: 900;
+      letter-spacing: -0.01em;
+    }
+    .footer-motto em {
+      color: var(--orange);
+      font-style: normal;
+    }
+
+    .footer-note {
+      font-size: 10px;
+      color: #888;
+      text-align: right;
+      line-height: 1.7;
+    }
+
+    /* ── Speed Read ── */
+    .speed-read {
+      border: 2px solid var(--black);
+      box-shadow: var(--shadow);
+      background: var(--white);
+      margin: 24px 0 4px;
+    }
+    .speed-read-hd {
+      background: var(--orange);
+      border-bottom: 2px solid var(--black);
+      padding: 7px 16px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .sr-label {
+      font-size: 10px;
+      font-weight: 900;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--black);
+    }
+    .sr-time {
+      font-size: 10px;
+      font-weight: 700;
+      color: var(--ink2);
+      font-family: 'Courier New', monospace;
+      letter-spacing: 0.1em;
+    }
+    .speed-items {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 0;
+    }
+    .sp-item {
+      background: var(--white);
+      padding: 14px 18px;
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      border-right: 1px solid #ddd;
+    }
+    .sp-item:last-child { border-right: none; }
+    .sp-n {
+      font-size: 32px;
+      font-weight: 900;
+      line-height: 1;
+      color: var(--orange);
+      font-family: 'Courier New', monospace;
+      flex-shrink: 0;
+      width: 28px;
+      margin-top: 2px;
+      -webkit-text-stroke: 1px var(--black);
+    }
+    .sp-t {
+      font-size: 13px;
+      line-height: 1.55;
+      color: var(--ink2);
+      font-weight: 500;
+    }
+    .sp-t strong { color: var(--ink); }
+
+    /* ── Responsive ── */
+    @media (max-width: 780px) {
+      body { margin: 0; box-shadow: none; }
+      .grid-3, .grid-3-row2, .grid-2-1, .feature-body-grid {
+        display: block;
+        background: transparent;
+      }
+      .gcol, .feat-main, .feat-sidebar {
+        border: 2px solid var(--black);
+        margin-bottom: 12px;
+        box-shadow: var(--shadow-sm);
+      }
+      .gcol + .gcol { margin-left: 0; }
+      .page { padding: 0 14px 28px; }
+      .mast-title-row { grid-template-columns: 1fr; text-align: center; gap: 8px; }
+      .mast-vol, .mast-right-col { text-align: center; }
+    }
+
+    /* ══ TAB 面板 ══ */
+    .tab-panel { display: none; }
+    .tab-panel.active { display: block; }
+
+    /* 总览区（始终可见）*/
+    .page-overview { padding: 0 28px 44px; background: var(--bg); }
+
+    /* ── 历史版本栏 ── */
+    .history-bar {
+      background: var(--white);
+      border-bottom: 2px solid var(--black);
+      padding: 7px 24px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      font-size: 11px;
+    }
+    .history-bar-label {
+      font-weight: 900;
+      color: var(--ink3);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-right: 4px;
+      flex-shrink: 0;
+    }
+    .history-bar a {
+      display: inline-block;
+      padding: 2px 9px;
+      border: 1.5px solid var(--black);
+      font-weight: 700;
+      color: var(--ink2);
+      text-decoration: none;
+      background: var(--bg);
+      box-shadow: 1px 1px 0 var(--black);
+    }
+    .history-bar a:hover { background: var(--orange); color: #fff; border-color: var(--orange); }
+    .history-bar a.current {
+      background: var(--orange);
+      color: #fff;
+      border-color: var(--orange);
+      pointer-events: none;
+    }
+
+    /* Tab 导航激活色改为橙色 */
+    .mast-nav a.active,
+    .mast-nav span.active {
+      background: var(--orange) !important;
+      color: #fff !important;
+      font-weight: 900;
+      box-shadow: inset 0 -3px 0 var(--black);
+    }
+  </style>
+</head>
+<body>
+
+<!-- ══ MASTHEAD ══ -->
+<header class="masthead">
+  <div class="mast-top">
+    <span class="mast-top-left">AI Signal · Builder 动态 · 每日精选</span>
+    <div class="mast-top-right">Vol. I &nbsp;·&nbsp; No. 216 &nbsp;·&nbsp; 2026年12月11日 · 星期四</div>
+  </div>
+
+  <div class="mast-title-row">
+    <div class="mast-vol">
+      晨版 · Morning Edition<br>
+      Builder 动态 · 每日精选<br>
+      精选 15 位 Builder
+    </div>
+    <div class="mast-name">
+      AI&nbsp;<span class="hi">SIGNAL</span>
+    </div>
+    <div class="mast-right-col">
+      X 动态 · 34 篇<br>
+      播客专题 · 1 期<br>
+      深度摘要 · 全文
+    </div>
+  </div>
+
+  <!-- 历史版本 -->
+  <div class="history-bar">
+    <span class="history-bar-label">历史版本</span>
+    <a href="./index.html" class="current">2026-12-11 · 最新</a>
+    <a href="./2026-12-10.html">2026-12-10</a>
+    <a href="./2026-12-09.html">2026-12-09</a>
+    <a href="./2026-12-08.html">2026-12-08</a>
+    <a href="./2026-12-07.html">2026-12-07</a>
+    <a href="./2026-12-06.html">2026-12-06</a>
+    <a href="./2026-12-05.html">2026-12-05</a>
+  </div>
+  <nav class="mast-nav" id="main-nav">
+    <a href="#" data-tab="china" class="active">国内 AI 前线</a>
+    <a href="#" data-tab="global">海外 Builder 动态</a>
+    <a href="#" data-tab="podcast">播客专题</a>
+  </nav>
+</header>
+
+<!-- ══ LEAD BANNER ══ -->
+<div class="lead-banner">
+  <div class="lead-kicker">头版头条 &nbsp;·&nbsp; Today's Signal</div>
+  <h1 class="lead-headline">从 DX 工程到 eval 工程</h1>
+  <p class="lead-deck">模型能力靠评测暴露。谁能造出逼真的考题，谁才能让 agent 真干活。</p>
+</div>
+
+<!-- Tab 面板：国内资讯 -->
+<div class="tab-panel page" id="panel-china">
+  
+  <div class="sec-bar">
+    <span class="sec-tag">中文圈</span>
+    <span class="sec-title">国内 AI 前线</span>
+    <span class="sec-count">公开来源 · 每日更新</span>
+  </div>
+  <div class="grid-3" style="display:grid;grid-template-columns:1fr;gap:0;border:2px solid var(--black);background:var(--black);">
+    <div class="gcol">
+      <div class="art-kicker">系统说明</div>
+      <h3 class="art-hed">无法核实近期资讯</h3>
+      <div class="art-body" style="margin:10px 0;">当前知识库截止2024年6月，无法核实2026年12月11日前后国内AI新闻；为避免编造，不输出未经核实内容。</div>
+      
+      
+      <div style="margin-top:10px;font-size:11px;font-weight:900;letter-spacing:0.06em;">
+        来源：<a href="https://www.google.com/search?q=%E6%97%A0%E6%B3%95%E6%A0%B8%E5%AE%9E%E8%BF%91%E6%9C%9F%E8%B5%84%E8%AE%AF%20%E7%B3%BB%E7%BB%9F%E8%AF%B4%E6%98%8E" target="_blank" style="color:var(--orange);text-decoration:underline;">系统说明 ↗</a>
+      </div>
+    </div></div>
+</div>
+
+<!-- Tab 面板：海外 Builder -->
+<div class="tab-panel page" id="panel-global">
+
+  <!-- ══ 30-SEC SPEED READ ══ -->
+  <div class="speed-read">
+    <div class="speed-read-hd">
+      <span class="sr-label">30 秒速览</span>
+      <span class="sr-time">/ TODAY'S BRIEF</span>
+    </div>
+    <div class="speed-items">
+      
+    <div class="sp-item">
+      <div class="sp-n">1</div>
+      <div class="sp-t"><strong>Boris Cherny：</strong>Duet 无 waitlist 开放，口述待办直接产出可用 PR</div>
+    </div>
+    <div class="sp-item">
+      <div class="sp-n">2</div>
+      <div class="sp-t"><strong>Aaron Levie：</strong>企业落地 AI 有套利，四类角色吃掉这波机会</div>
+    </div>
+    <div class="sp-item">
+      <div class="sp-n">3</div>
+      <div class="sp-t"><strong>Fabian (Lovable)：</strong>130 亿估值、6 亿 ARR，把 Vite 重写成 Rust</div>
+    </div>
+    </div>
+  </div>
+
+  <!-- ══ QUOTE OF THE DAY ══ -->
+  <div class="qotd-wrap">
+    <div class="qotd-label">「一句话」 of the day</div>
+    <blockquote class="qotd">以后回看没有 AI 的软件工程，我们会想：这些活儿居然全是手搓的？</blockquote>
+    <div class="qotd-attr">Guillermo Rauch · @rauchg</div>
+  </div>
+
+  <!-- ══ EDITORIAL + TAGS ══ -->
+  <div class="editorial-row">
+    <div class="editorial-box">
+      <div class="editorial-label">📝 主编按语</div>
+      <p class="editorial-text">模型不再是瓶颈，工程化才是。Duet 把口述变成 PR，Rauch 把工作重心搬到 eval，Levie 指出企业落地靠的是桥接前沿和现实。最后一公里，钱和话语权都在那里。</p>
+    </div>
+    <div class="tags-box">
+      <div class="editorial-label">🏷️ 本期标签</div>
+      <div class="tags-list">
+        <span class="tag">#AI工程化</span>
+        <span class="tag">#Eval</span>
+        <span class="tag">#企业AI</span>
+        <span class="tag">#VibeCoding</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══ SECTION 01 · X 动态 ══ -->
+  <div class="sec-bar" id="sec-x">
+    <span class="sec-tag">X / Twitter</span>
+    <span class="sec-title">Builder 动态</span>
+    <span class="sec-count">今日 15 位 builder · 34 条推文</span>
+  </div>
+
+  <div class="grid-3">
+    <div class="gcol">
+      <div class="art-kicker">AI 动态 · X Signal</div>
+      <h2 class="art-hed sm">Swyx 公开向 NeurIPS 组织者（Sanmi Koyejo、Lester Mackey、Mark Riedl）询问如何获得 NeurIPS 2027 旧金山卫星会的承办权，理由是他所在的 AI Engineer 团队会议办得好</h2>
+      <div class="byline">
+        Swyx
+        <span class="handle">@swyx</span>
+        <span class="ts">2026-12-10</span>
+      </div>
+      
+      <div class="tweet-orig">
+        ok who do i gotta ask to host NeurIPS 2027 satellite in SF?
+
+we host good conferences https://t.co/t94UzxRJmP
+        <a href="https://x.com/swyx/status/2131082118365319305" target="_blank">↗ 查看原推</a>
+      </div>
+      <div class="sumbox lime">
+        <div class="lbl">中文摘要</div>
+        <p>Swyx 公开向 NeurIPS 组织者（Sanmi Koyejo、Lester Mackey、Mark Riedl）询问如何获得 NeurIPS 2027 旧金山卫星会的承办权，理由是他所在的 AI Engineer 团队会议办得好。所以这对你的用处在于：AI 会议承办权正在成为社区话语权的争夺点，掌握线下会场的人能更早接触论文作者和工程团队。如果想在 AI 圈建立影响力，办会比发推更有效。</p>
+      </div>
+      
+      <div class="engage">❤ 118 &nbsp;↻ 2 &nbsp;💬 22</div>
+    </div>
+    <div class="gcol">
+      <div class="art-kicker">AI 动态 · X Signal</div>
+      <h2 class="art-hed sm">Josh Woodward 宣布 Google 智能眼镜开售：41 克，单次充电续航 9 小时，支持 70 多种语言实时翻译，带物理关闭开关</h2>
+      <div class="byline">
+        Josh Woodward
+        <span class="handle">@joshwoodward</span>
+        <span class="ts">2026-12-10</span>
+      </div>
+      
+      <div class="tweet-orig">
+        Get your glasses, starting today! They weigh 41g, last up to 9 hours on a single charge, translate 70+ languages live, and have a physical off switch. The audio is great - so good …
+        <a href="https://x.com/joshwoodward/status/2131074439009947711" target="_blank">↗ 查看原推</a>
+      </div>
+      <div class="sumbox lime">
+        <div class="lbl">中文摘要</div>
+        <p>Josh Woodward 宣布 Google 智能眼镜开售：41 克，单次充电续航 9 小时，支持 70 多种语言实时翻译，带物理关闭开关。他主打的卖点是音频质量——足以直接用来打免提电话和听音乐。这是他作为 Google Labs 和 Gemini App 负责人少见的硬件端动作。</p>
+      </div>
+      
+      <div class="sumbox" style="border-left:3px solid var(--orange);background:var(--white);margin-top:8px;">
+        <div class="lbl" style="color:var(--orange);">🧭 顾问有话说</div>
+        <p>智能眼镜把多模态交互的入口从手机转向可穿戴设备，咨询公司在为客户设计一线场景（现场巡检、跨境服务、远程协作）时，需要把硬件续航、离线能力和合规开关纳入方案前提，而非默认手机作为唯一终端。</p>
+      </div>
+      <div class="engage">❤ 352 &nbsp;↻ 10 &nbsp;💬 31</div>
+    </div>
+    <div class="gcol">
+      <div class="art-kicker">AI 动态 · X Signal</div>
+      <h2 class="art-hed sm">Boris Cherny 边走边和 Duet 口述 to-do，回来时 Claude 已产出可用 PR，或代码已合入可直接用</h2>
+      <div class="byline">
+        Boris Cherny
+        <span class="handle">@bcherny</span>
+        <span class="ts">2026-12-10</span>
+      </div>
+      
+      <div class="tweet-orig">
+        I talk through my to-do list with Duet on walks, and by the time I’m back Claude either has a working PR or the code is already landed and ready for me to use. From the same thread…
+        <a href="https://x.com/bcherny/status/2131105499487887415" target="_blank">↗ 查看原推</a>
+      </div>
+      <div class="sumbox lime">
+        <div class="lbl">中文摘要</div>
+        <p>Boris Cherny 边走边和 Duet 口述 to-do，回来时 Claude 已产出可用 PR，或代码已合入可直接用。同一线程还能启动 Project、Claude Code session，或查看本机任务。Duet 结束 research preview，Pro/Max/Ultra/Team 无 waitlist 开放。</p>
+      </div>
+      
+      <div class="sumbox" style="border-left:3px solid var(--orange);background:var(--white);margin-top:8px;">
+        <div class="lbl" style="color:var(--orange);">🧭 顾问有话说</div>
+        <p>交付单元正从“人操作工具”转为“口述目标—代理产出可审阅工件”。咨询公司按工时和人工中间稿计费的价值锚点会被压缩，方法论应转向问题定义、验收标准与多代理任务编排。</p>
+      </div>
+      <div class="engage">❤ 1870 &nbsp;↻ 64 &nbsp;💬 283</div>
+    </div></div>
+<div class="grid-3-row2">
+    <div class="gcol">
+      <div class="art-kicker">AI 动态 · X Signal</div>
+      <h2 class="art-hed sm">他先把当下定义为「跨越与突破的时代」，紧接着公开征集 Codex 下一步该改什么，评论区已涌进近两千条回复</h2>
+      <div class="byline">
+        Thibault Sottiaux
+        <span class="handle">@thsottiaux</span>
+        <span class="ts">2026-12-10</span>
+      </div>
+      
+      <div class="tweet-orig">
+        Entering an era of leaps and breakthroughs https://t.co/NT5pOKp8f9
+        <a href="https://x.com/thsottiaux/status/2131156698006159392" target="_blank">↗ 查看原推</a>
+      </div>
+      <div class="sumbox lime">
+        <div class="lbl">中文摘要</div>
+        <p>他先把当下定义为「跨越与突破的时代」，紧接着公开征集 Codex 下一步该改什么，评论区已涌进近两千条回复。两条推文都没写具体功能或数据，信息全压在配图里。可以确定的是，Codex 的优先级此刻由公开反馈排序，去原推留一条需求，比走内部渠道更快被看到。</p>
+      </div>
+      
+      <div class="sumbox" style="border-left:3px solid var(--orange);background:var(--white);margin-top:8px;">
+        <div class="lbl" style="color:var(--orange);">🧭 顾问有话说</div>
+        <p>产品负责人用公开征集替代内部路线图排序，直接压缩了咨询项目里需求访谈与优先级工作坊的空间；交付价值必须前移到流程改造和数据治理，否则客户会问：这些我们自己发条推就能拿到。</p>
+      </div>
+      <div class="engage">❤ 2768 &nbsp;↻ 92 &nbsp;💬 270</div>
+    </div>
+    <div class="gcol">
+      <div class="art-kicker">AI 动态 · X Signal</div>
+      <h2 class="art-hed sm">Peter Yang 和 Antigravity 团队的 @kevinhou22 吃饭，吐槽产品缺功能时对方透露：他们正在重做 harness，量级相当于从 Gemini 3.5 跳到 Neon</h2>
+      <div class="byline">
+        Peter Yang
+        <span class="handle">@petergyang</span>
+        <span class="ts">2026-12-11</span>
+      </div>
+      
+      <div class="tweet-orig">
+        I had dinner with @kevinhou22 from the @antigravity team last night and naturally had to complain to him about various missing features and let's just say they're cooking something…
+        <a href="https://x.com/petergyang/status/2131183066236465495" target="_blank">↗ 查看原推</a>
+      </div>
+      <div class="sumbox lime">
+        <div class="lbl">中文摘要</div>
+        <p>Peter Yang 和 Antigravity 团队的 @kevinhou22 吃饭，吐槽产品缺功能时对方透露：他们正在重做 harness，量级相当于从 Gemini 3.5 跳到 Neon。他自己现在基本只通过 agent 读邮件，但仍被 @rsg 的新邮箱 App 拉回 inbox，说设计漂亮、onboarding 做得用心。他同时吐槽 LinkedIn 已被 AI 垃圾内容淹没，而在 X 上至少还能用 Grok bot 自动拉黑那些回复。</p>
+      </div>
+      
+      <div class="sumbox" style="border-left:3px solid var(--orange);background:var(--white);margin-top:8px;">
+        <div class="lbl" style="color:var(--orange);">🧭 顾问有话说</div>
+        <p>Agent 产品的分水岭已经从模型能力转到 harness 工程，客户侧 AI 转型的交付重心也随之从选模型转向编排层与工具层设计；多数咨询公司在这一层没有可交付的工程能力，项目容易停在策略建议而拿不到落地预算。</p>
+      </div>
+      <div class="engage">❤ 305 &nbsp;↻ 7 &nbsp;💬 29</div>
+    </div>
+    <div class="gcol">
+      <div class="art-kicker">AI 动态 · X Signal</div>
+      <h2 class="art-hed sm">Codex 团队针对用户抱怨应用过于复杂，做了一轮大幅简化</h2>
+      <div class="byline">
+        Nan Yu
+        <span class="handle">@thenanyu</span>
+        <span class="ts">2026-12-11</span>
+      </div>
+      
+      <div class="tweet-orig">
+        product manager https://t.co/mipmcMw4ux
+        <a href="https://x.com/thenanyu/status/2131187733632803158" target="_blank">↗ 查看原推</a>
+      </div>
+      <div class="sumbox lime">
+        <div class="lbl">中文摘要</div>
+        <p>Codex 团队针对用户抱怨应用过于复杂，做了一轮大幅简化。Nan Yu 说现在 Codex 的使用手感明显变好，后续还会继续提高质量和易用性。他发的“product manager”更像一句吐槽，没有额外产品信息。</p>
+      </div>
+      
+      <div class="sumbox" style="border-left:3px solid var(--orange);background:var(--white);margin-top:8px;">
+        <div class="lbl" style="color:var(--orange);">🧭 顾问有话说</div>
+        <p>AI 编程工具正从功能堆叠转向降低使用门槛；咨询项目若仍用工具数量而非工作流顺畅度衡量落地效果，会高估客户实际采用率。</p>
+      </div>
+      <div class="engage">❤ 1152 &nbsp;↻ 46 &nbsp;💬 21</div>
+    </div></div>
+<div class="grid-3-row2">
+    <div class="gcol">
+      <div class="art-kicker">AI 动态 · X Signal</div>
+      <h2 class="art-hed sm">Madhu Guru 用“larp”调侃 X 上的 AI 数学热：大家假装对 Navier-Stokes、黎曼猜想和 P=BQP 早有深思</h2>
+      <div class="byline">
+        Madhu Guru
+        <span class="handle">@realmadhuguru</span>
+        <span class="ts">2026-12-11</span>
+      </div>
+      
+      <div class="tweet-orig">
+        model intelligence is growing exponentially. can our larp game keep up ?
+
+it’s been a great year for larping on X -  we pretended to be mind blown over navier stokes and riemann hy…
+        <a href="https://x.com/realmadhuguru/status/2131193127457403283" target="_blank">↗ 查看原推</a>
+      </div>
+      <div class="sumbox lime">
+        <div class="lbl">中文摘要</div>
+        <p>Madhu Guru 用“larp”调侃 X 上的 AI 数学热：大家假装对 Navier-Stokes、黎曼猜想和 P=BQP 早有深思。他的判断是模型智能在指数增长，下一步生物学、医学、材料科学的突破会接连出现。到那时，我们得在几小时内对这些领域形成强观点，先练好跨领域装懂也算一种准备。</p>
+      </div>
+      
+      <div class="sumbox" style="border-left:3px solid var(--orange);background:var(--white);margin-top:8px;">
+        <div class="lbl" style="color:var(--orange);">🧭 顾问有话说</div>
+        <p>模型把跨学科突破压缩成小时级议题后，咨询公司的专家网络不能只靠资历背书，必须能快速产出可追溯的领域判断；否则客户会拿模型生成的假设直接检验顾问，长周期研究交付的溢价会被压低。</p>
+      </div>
+      <div class="engage">❤ 15 &nbsp;↻ 2 &nbsp;💬 1</div>
+    </div>
+    <div class="gcol">
+      <div class="art-kicker">AI 动态 · X Signal</div>
+      <h2 class="art-hed sm">Amjad Masad 提出，用公开数据训练出来的模型应该属于公共品</h2>
+      <div class="byline">
+        Amjad Masad
+        <span class="handle">@amasad</span>
+        <span class="ts">2026-12-10</span>
+      </div>
+      
+      <div class="tweet-orig">
+        In the spirit of the '90s RSA T-shirts that protested government restrictions on encryption, I made a T-shirt containing the full weight of a language model downloaded from Hugging…
+        <a href="https://x.com/amasad/status/2131109776130252818" target="_blank">↗ 查看原推</a>
+      </div>
+      <div class="sumbox lime">
+        <div class="lbl">中文摘要</div>
+        <p>Amjad Masad 提出，用公开数据训练出来的模型应该属于公共品。Replit 在 2022-2023 年就开始训练代码模型，他认为既然训练语料来自开源，模型本身也该开源。他的底线是预训练基座模型必须公开，公司可以保留那些在私有数据和环境中完成 post-train 的模型。他还把一整份从 Hugging Face 下载的模型权重印在 T 恤上，用&quot;COME AND TRACE IT&quot;回应数据溯源监管。</p>
+      </div>
+      
+      <div class="sumbox" style="border-left:3px solid var(--orange);background:var(--white);margin-top:8px;">
+        <div class="lbl" style="color:var(--orange);">🧭 顾问有话说</div>
+        <p>基座模型公共化一旦成为监管或行业默认，基础模型厂商的定价权就被压缩，咨询项目里&quot;选型比较&quot;这类交付内容随之贬值。议价能力转移到客户私有数据与后训练环节，方法论需围绕数据资产确权和治理重建。</p>
+      </div>
+      <div class="engage">❤ 1887 &nbsp;↻ 249 &nbsp;💬 111</div>
+    </div>
+    <div class="gcol">
+      <div class="art-kicker">AI 动态 · X Signal</div>
+      <h2 class="art-hed sm">Rauch 用 @harborframework 基于 Vercel 代码库里最难的历史 bug（那些引发线上缺陷的隐蔽边界情况）做了一套更狠的 Next.js 内部评测集，结论是 Fable 的 IQ 最高、Neon 的性价比最好，但模型离及格还远</h2>
+      <div class="byline">
+        Guillermo Rauch
+        <span class="handle">@rauchg</span>
+        <span class="ts">2026-12-10</span>
+      </div>
+      
+      <div class="tweet-orig">
+        We’ll look back on our pre-AI software engineering and think: “we accomplished all of that by hand!?”
+        <a href="https://x.com/rauchg/status/2131026567585521758" target="_blank">↗ 查看原推</a>
+      </div>
+      <div class="sumbox lime">
+        <div class="lbl">中文摘要</div>
+        <p>Rauch 用 @harborframework 基于 Vercel 代码库里最难的历史 bug（那些引发线上缺陷的隐蔽边界情况）做了一套更狠的 Next.js 内部评测集，结论是 Fable 的 IQ 最高、Neon 的性价比最好，但模型离及格还远。他把这轮变化说得很直接：工作重心已经从「DX 工程」变成「eval 工程」，谁能设计出逼真的考题，谁才能让 agent 发挥出真实水平。另一条推文里，他预判未来回看前 AI 时代的软件工程会惊讶：「这些居然全是手写的？」</p>
+      </div>
+      
+      <div class="sumbox" style="border-left:3px solid var(--orange);background:var(--white);margin-top:8px;">
+        <div class="lbl" style="color:var(--orange);">🧭 顾问有话说</div>
+        <p>评测集正在取代模型选型成为客户 AI 项目的核心资产：基于自身生产缺陷构建私有 benchmark，比任何公开榜单都更能决定采购与落地效果。咨询公司若仍停留在方法论框架和选型建议，交付物会被客户内部的 eval 工程团队直接替代。</p>
+      </div>
+      <div class="engage">❤ 1668 &nbsp;↻ 68 &nbsp;💬 280</div>
+    </div></div>
+<div class="grid-3-row2">
+    <div class="gcol">
+      <div class="art-kicker">AI 动态 · X Signal</div>
+      <h2 class="art-hed sm">Levie 认为，企业落地 AI 的真正难点是技术、流程变更与几乎每周刷新的最佳实践叠加，能桥接 AI 前沿和企业实际工作的人因此存在明显套利空间</h2>
+      <div class="byline">
+        Aaron Levie
+        <span class="handle">@levie</span>
+        <span class="ts">2026-12-10</span>
+      </div>
+      
+      <div class="tweet-orig">
+        Whatever you want to call these roles, keeping up with the pace of change in AI is insanely hard which is why there’s substantial arbitrage in being able to bridge the frontier of …
+        <a href="https://x.com/levie/status/2130921538115469704" target="_blank">↗ 查看原推</a>
+      </div>
+      <div class="sumbox lime">
+        <div class="lbl">中文摘要</div>
+        <p>Levie 认为，企业落地 AI 的真正难点是技术、流程变更与几乎每周刷新的最佳实践叠加，能桥接 AI 前沿和企业实际工作的人因此存在明显套利空间。他把机会拆成四类：企业内部的 AI/FDE 角色、帮企业导入最佳实践的部署公司、交付端到端方案的应用 AI 公司，以及直接交付结果的 agent-native 服务商。</p>
+      </div>
+      
+      <div class="sumbox" style="border-left:3px solid var(--orange);background:var(--white);margin-top:8px;">
+        <div class="lbl" style="color:var(--orange);">🧭 顾问有话说</div>
+        <p>咨询公司的传统交付边界会被部署公司和 agent-native 服务商挤压，客户越来越为可运行的结果付费，而非为认知差付费。合伙人应把模型与工具评估、流程重构、结果交付合并到同一团队，否则 FDE 型人才和垂直服务商会分流项目预算。</p>
+      </div>
+      <div class="engage">❤ 531 &nbsp;↻ 36 &nbsp;💬 148</div>
+    </div>
+    <div class="gcol">
+      <div class="art-kicker">AI 动态 · X Signal</div>
+      <h2 class="art-hed sm">Garry Tan 判断 speech-to-speech 是多模态模型真正投入实际工作的关键能力：重点在于让模型能直接嵌入真实业务流程，跳过演示级的对话效果</h2>
+      <div class="byline">
+        Garry Tan
+        <span class="handle">@garrytan</span>
+        <span class="ts">2026-12-10</span>
+      </div>
+      
+      <div class="tweet-orig">
+        Speech to speech is a huge deal for multi-modal models doing real work https://t.co/kN0wN0ZXy1
+        <a href="https://x.com/garrytan/status/2131100120309694571" target="_blank">↗ 查看原推</a>
+      </div>
+      <div class="sumbox lime">
+        <div class="lbl">中文摘要</div>
+        <p>Garry Tan 判断 speech-to-speech 是多模态模型真正投入实际工作的关键能力：重点在于让模型能直接嵌入真实业务流程，跳过演示级的对话效果。他同时把 open weight 模型的合法地位当作需要主动争取的政策议题，认为是否允许开源权重是必须明确表态的立场，而非默认的自由。</p>
+      </div>
+      
+      <div class="sumbox" style="border-left:3px solid var(--orange);background:var(--white);margin-top:8px;">
+        <div class="lbl" style="color:var(--orange);">🧭 顾问有话说</div>
+        <p>语音交互的成熟会使模型选型标准从文本接口转向端到端任务闭环，客户项目重心也从系统集成转向流程重设计，对交付团队的交互设计与运营理解要求高于模型调参能力。open weight 的合规状态已成为架构决策时必须考虑的变量，顾问若只给出技术方案、不说明监管路径，交付物在两三年内就会失效。</p>
+      </div>
+      <div class="engage">❤ 372 &nbsp;↻ 31 &nbsp;💬 44</div>
+    </div>
+    <div class="gcol">
+      <div class="art-kicker">AI 动态 · X Signal</div>
+      <h2 class="art-hed sm">Matt Turck 与 Factory CEO MatanSF 的判断：每段软件都要被持续重写，Factory 部分团队已有 70% 代码由 AI 产出</h2>
+      <div class="byline">
+        Matt Turck
+        <span class="handle">@mattturck</span>
+        <span class="ts">2026-12-10</span>
+      </div>
+      
+      <div class="tweet-orig">
+        So Datadog built a database on ClickHouse's turf; ClickHouse had been building into Datadog's turf; everyone overlaps with Databricks, which overlaps with Snowflake &amp;amp; ClickHous…
+        <a href="https://x.com/mattturck/status/2131170165882773775" target="_blank">↗ 查看原推</a>
+      </div>
+      <div class="sumbox lime">
+        <div class="lbl">中文摘要</div>
+        <p>Matt Turck 与 Factory CEO MatanSF 的判断：每段软件都要被持续重写，Factory 部分团队已有 70% 代码由 AI 产出。真正的瓶颈是 code review，写得多并不等于交付得多，审不过来就是白写。工程师会往安全工程师方向转。他另一条推文把数据基础设施的边界画清楚了：Datadog、ClickHouse、Databricks、Snowflake 已互相踩进对方地盘，没有谁只守自己那块。</p>
+      </div>
+      
+      <div class="sumbox" style="border-left:3px solid var(--orange);background:var(--white);margin-top:8px;">
+        <div class="lbl" style="color:var(--orange);">🧭 顾问有话说</div>
+        <p>客户侧 AI 编码的价值锚点已从产出量转向评审与治理能力，咨询交付若仍按人天或代码规模计价，议价基础会迅速消失。可收费的新位置是帮客户重建 review 流程、权限边界和模型无关的执行框架（harness），并把安全作为第一个落地场景——这也是企业客户真实的采购起点。</p>
+      </div>
+      <div class="engage">❤ 275 &nbsp;↻ 12 &nbsp;💬 21</div>
+    </div></div>
+<div class="grid-3-row2">
+    <div class="gcol">
+      <div class="art-kicker">AI 动态 · X Signal</div>
+      <h2 class="art-hed sm">他批评某个项目一边照常发版、一边无视安全漏洞报告，而这个项目每月下载量高达 2.38 亿次</h2>
+      <div class="byline">
+        Peter Steinberger
+        <span class="handle">@steipete</span>
+        <span class="ts">2026-12-11</span>
+      </div>
+      
+      <div class="tweet-orig">
+        Pushing releases while ignoring security reports is pretty wild. 
+238 million downloads per month. https://t.co/qLikiy4HvO
+        <a href="https://x.com/steipete/status/2131220746634695036" target="_blank">↗ 查看原推</a>
+      </div>
+      <div class="sumbox lime">
+        <div class="lbl">中文摘要</div>
+        <p>他批评某个项目一边照常发版、一边无视安全漏洞报告，而这个项目每月下载量高达 2.38 亿次。他的意思很直接：到了这个体量，忽略安全报告就不再是疏忽，而是把风险分摊给所有下游使用者。对依赖这类开源组件的团队来说，该关注的不只是版本更新日志，还有维护者到底有没有在处理安全问题。</p>
+      </div>
+      
+      <div class="sumbox" style="border-left:3px solid var(--orange);background:var(--white);margin-top:8px;">
+        <div class="lbl" style="color:var(--orange);">🧭 顾问有话说</div>
+        <p>开源依赖的安全治理已从工程细节变成客户交付的合规边界。当月下载量 2.38 亿次的组件长期搁置漏洞报告时，采购和技术架构评审就应把维护者的响应机制纳入供应商尽职调查，而不只是比较功能与成本。</p>
+      </div>
+      <div class="engage">❤ 114 &nbsp;↻ 7 &nbsp;💬 19</div>
+    </div>
+    <div class="gcol">
+      <div class="art-kicker">AI 动态 · X Signal</div>
+      <h2 class="art-hed sm">Dan Shipper 提出「每家公司都需要一支 frontier team」——不是把 AI 摊给全员，而是养一支小规模、直接在一线试验最新模型和工具的团队，替整个组织探路</h2>
+      <div class="byline">
+        Dan Shipper
+        <span class="handle">@danshipper</span>
+        <span class="ts">2026-12-10</span>
+      </div>
+      
+      <div class="tweet-orig">
+        proud that @every is a small early investor 
+
+Nicole is killing it!! https://t.co/ESSM5AgYqc
+        <a href="https://x.com/danshipper/status/2131059703350210770" target="_blank">↗ 查看原推</a>
+      </div>
+      <div class="sumbox lime">
+        <div class="lbl">中文摘要</div>
+        <p>Dan Shipper 提出「每家公司都需要一支 frontier team」——不是把 AI 摊给全员，而是养一支小规模、直接在一线试验最新模型和工具的团队，替整个组织探路。同一时间段他还提到 Every 作为早期小股东投了 Nicole 的项目，在为这类前沿实践者背书。</p>
+      </div>
+      
+      <div class="sumbox" style="border-left:3px solid var(--orange);background:var(--white);margin-top:8px;">
+        <div class="lbl" style="color:var(--orange);">🧭 顾问有话说</div>
+        <p>客户 AI 转型的真正抓手不是全员培训，而是在 CEO 之下设一支十人以内、有权绕过既有流程的前沿团队；咨询公司若仍按传统大团队交付模式接单，会把这块最有价值的设计权让给客户内部或 Boutique 竞争者。</p>
+      </div>
+      <div class="engage">❤ 65 &nbsp;↻ 0 &nbsp;💬 2</div>
+    </div>
+    <div class="gcol">
+      <div class="art-kicker">AI 动态 · X Signal</div>
+      <h2 class="art-hed sm">Claude 推出独立应用 Claude Duet，用来统一调度分散在各个 Claude 里的工作：可以从中直接发起 project 或 Claude Code session，并指定它能读取和操作哪些内容</h2>
+      <div class="byline">
+        Claude
+        <span class="handle">@claudeai</span>
+        <span class="ts">2026-12-10</span>
+      </div>
+      
+      <div class="tweet-orig">
+        Claude Duet now asks about a third less often before starting email, calendar, and document-related work. You can also tell it once which steps it can take without asking.
+
+It's st…
+        <a href="https://x.com/claudeai/status/2131090975585914994" target="_blank">↗ 查看原推</a>
+      </div>
+      <div class="sumbox lime">
+        <div class="lbl">中文摘要</div>
+        <p>Claude 推出独立应用 Claude Duet，用来统一调度分散在各个 Claude 里的工作：可以从中直接发起 project 或 Claude Code session，并指定它能读取和操作哪些内容。审批频率降低约三分之一，低风险步骤支持一次性授权，支付和删除仍逐次确认。目前已上线 iOS、Android、Mac 和 web，企业版可申请私有 beta，EEA、英国和瑞士在后续推进名单里。</p>
+      </div>
+      
+      <div class="sumbox" style="border-left:3px solid var(--orange);background:var(--white);margin-top:8px;">
+        <div class="lbl" style="color:var(--orange);">🧭 顾问有话说</div>
+        <p>Agent 产品的竞争点正从模型能力转向权限治理，把审批做成分级的信任配置，直接决定企业敢把工作流放到多深的位置。咨询交付 agent 方案时，权限设计必须与流程再造同步推进，否则客户的合规与风控部门会成为实际落地的瓶颈。</p>
+      </div>
+      <div class="engage">❤ 894 &nbsp;↻ 21 &nbsp;💬 20</div>
+    </div></div>
+
+</div><!-- /panel-global -->
+
+<!-- Tab 面板：播客专题 -->
+<div class="tab-panel page" id="panel-podcast">
+  
+  <div class="feature-wrap">
+    <div class="feature-hero">
+      <div class="feat-kicker">播客 · Podcast</div>
+      <h2 class="feat-hed">拆解Lovable：130亿美元氛围编程机器的工程内幕</h2>
+      <p class="feat-deck" style="margin-bottom:4px;">Latent Space</p>
+      <p style="font-size:11px;color:var(--ink4);font-style:italic;">Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special</p>
+    </div>
+    <div class="feature-body-grid">
+      <div class="feat-main">
+        <p class="feat-body drop">Lovable的核心不是给工程师补一个AI代码助手，而是让没有编程经验的人直接做出能上线的业务软件。它把前端生成、云资源、托管和业务基础设施塞进同一个聊天式界面，所以非技术用户能靠它开店、做内部工具或对外网站。对创业者和业务团队来说，采购软件的门槛被改成“描述需求并持续迭代”，选型时要看平台能否把生成、部署和运营接成一条链，而不只是生成一个漂亮页面。</p><p style="margin:10px 0;">规模数据已经足够说明这不是演示玩具：Lovable按130亿美元估值融资，年化收入6亿美元，用户累计做了7000万个项目，月访问量超过10亿次。你用不用Lovable是另一回事，但评估任何AI建站或建应用平台时，都该按这个量级看它能否承受非技术用户的高频试错、长尾项目和上线后的真实流量。承接不住，生成体验再顺也只是原型工具。</p><p style="margin:10px 0;">更少被看到的是后端工程。为了让agent式工作流跑得动，Lovable重做了前端构建链路，甚至用vibe coding方式把Vite重写成Rust版本Orange Juice。判断很直接：当用户从写代码变成不断让agent改代码，构建工具、依赖管理和部署流程都会成为瓶颈；不解决这些底层问题，前端对话再流畅也会被卡住。</p><p style="margin:10px 0;">Lovable的终局也不止建站。它把自己类比成Stripe、Wix、Squarespace、WordPress和自有应用的组合，并计划帮用户注册公司、赚到第一美元。对做SaaS和内部工具的人，这意味着竞争边界在移动：未来抢走预算的可能不是另一个代码编辑器，而是一个把“想法到上线到收款”打包完成的软件工厂。Fabian承认早期只能生成简单原型，今天体验变好来自模型能力持续进化，所以别把当前产品形态当终局，要盯它把哪些业务环节吞进去。</p>
+        <div class="feat-meta">
+          <a href="https://www.youtube.com/watch?v=BSh9_j5MtOA" target="_blank">↗ 查看原视频</a>
+        </div>
+      </div>
+      <div class="feat-sidebar">
+        <div class="kp-header">核心要点</div>
+        
+      <div class="kp">
+        <div class="kp-n">1</div>
+        <div class="kp-t">Lovable的核心不是给工程师补一个AI代码助手，而是让没有编程经验的人直接做出能上线的业务软件。</div>
+      </div>
+      <div class="kp">
+        <div class="kp-n">2</div>
+        <div class="kp-t">它把前端生成、云资源、托管和业务基础设施塞进同一个聊天式界面，所以非技术用户能靠它开店、做内部工具或对外网站。</div>
+      </div>
+      <div class="kp">
+        <div class="kp-n">3</div>
+        <div class="kp-t">对创业者和业务团队来说，采购软件的门槛被改成“描述需求并持续迭代”，选型时要看平台能否把生成、部署和运营接成一条链，而不只是生成一个漂亮页面。</div>
+      </div>
+      <div class="kp">
+        <div class="kp-n">4</div>
+        <div class="kp-t">规模数据已经足够说明这不是演示玩具：Lovable按130亿美元估值融资，年化收入6亿美元，用户累计做了7000万个项目，月访问量超过10亿次。</div>
+      </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ FOOTER ══ -->
+<footer class="site-footer">
+  <div class="footer-motto"><em>AI Signal</em> · Builder 动态 · 每日精选</div>
+  <div class="footer-note">
+    数据来源：X 公开推文 &amp; 播客转录 &nbsp;·&nbsp; AI 辅助摘要 &nbsp;·&nbsp; 观点归属原作者<br>
+    生成日期 2026-12-11 &nbsp;·&nbsp; 第 216 期
+  </div>
+</footer>
+
+<!-- ══ Tab 切换 JS ══ -->
+<script>
+(function () {
+  var nav = document.getElementById('main-nav');
+  if (!nav) return;
+  var tabs = Array.prototype.slice.call(nav.querySelectorAll('a[data-tab]'));
+
+  function activateTab(tabId) {
+    tabs.forEach(function(t) {
+      t.classList.toggle('active', t.getAttribute('data-tab') === tabId);
+    });
+    var panels = document.querySelectorAll('.tab-panel');
+    panels.forEach(function(p) {
+      p.classList.toggle('active', p.id === 'panel-' + tabId);
+    });
+    try { sessionStorage.setItem('activeTab', tabId); } catch(e) {}
+  }
+
+  tabs.forEach(function(tab) {
+    tab.addEventListener('click', function(e) {
+      e.preventDefault();
+      activateTab(tab.getAttribute('data-tab'));
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  });
+
+  var saved;
+  try { saved = sessionStorage.getItem('activeTab'); } catch(e) {}
+  var firstTab = tabs.length ? tabs[0].getAttribute('data-tab') : null;
+  activateTab(saved && document.getElementById('panel-' + saved) ? saved : firstTab);
+})();
+</script>
+
+</body>
+</html>
