@@ -1,0 +1,1508 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Signal · 2026-12-12</title>
+  <style>
+    @font-face {
+      font-family: 'SHSCN';
+      src: url('SourceHanSansCN-Regular.otf') format('opentype');
+      font-weight: 400;
+    }
+    @font-face {
+      font-family: 'SHSCN';
+      src: url('SourceHanSansCN-Medium.otf') format('opentype');
+      font-weight: 500;
+    }
+    @font-face {
+      font-family: 'SHSCN';
+      src: url('SourceHanSansCN-Bold.otf') format('opentype');
+      font-weight: 700;
+    }
+    @font-face {
+      font-family: 'SHSCN';
+      src: url('SourceHanSansCN-Heavy.otf') format('opentype');
+      font-weight: 900;
+    }
+
+    /* ─── Quote of the Day ─── */
+    .qotd-wrap {
+      border: 2px solid var(--black);
+      border-radius: 4px;
+      box-shadow: 4px 4px 0 var(--black);
+      background: var(--black);
+      padding: 32px 40px;
+      margin: 32px 0 24px;
+    }
+    .qotd-label {
+      font-size: 11px;
+      font-weight: 900;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--orange);
+      margin-bottom: 16px;
+    }
+    .qotd {
+      font-size: clamp(20px, 2.4vw, 30px);
+      font-weight: 700;
+      line-height: 1.5;
+      color: #fff;
+      border: none;
+      margin: 0 0 14px;
+      padding: 0;
+    }
+    .qotd-attr {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--orange);
+      letter-spacing: 0.04em;
+    }
+    /* ─── Editorial + Tags ─── */
+    .editorial-row {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 0;
+      border: 2px solid #373a3e;
+      box-shadow: 4px 4px 0 #373a3e;
+      margin-bottom: 28px;
+      background: #373a3e;
+    }
+    .editorial-box {
+      background: var(--orange-pale);
+      padding: 22px 26px;
+    }
+    .tags-box {
+      background: var(--white);
+      padding: 22px 26px;
+      min-width: 260px;
+      border-left: 2px solid #373a3e;
+    }
+    .editorial-label {
+      font-size: 10px;
+      font-weight: 900;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--ink3);
+      margin-bottom: 10px;
+    }
+    .editorial-text {
+      font-size: 14px;
+      font-weight: 500;
+      line-height: 1.8;
+      color: var(--ink);
+    }
+    .tags-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .tag {
+      display: inline-block;
+      border: 2px solid #373a3e;
+      border-radius: 3px;
+      padding: 4px 12px;
+      font-size: 12px;
+      font-weight: 700;
+      background: #fff;
+      box-shadow: 2px 2px 0 #000;
+      cursor: default;
+    }
+    .tag:hover { background: var(--orange); }
+    /* ─── Reset ─── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    ::selection { background: var(--orange); color: var(--black); }
+    ::-moz-selection { background: var(--orange); color: var(--black); }
+
+    /* ─── Tokens ─── */
+    :root {
+      --bg:        #f4f3ef;
+      --white:     #fffffe;
+      --black:     #373a3e;
+      --ink:       #1a1a1a;
+      --ink2:      #3d3d3d;
+      --ink3:      #777777;
+      --ink4:      #aaaaaa;
+      --lime: #ff8a00; --orange: #ff8a00;
+      --lime-pale: #fff0d4; --orange-pale: #fff0d4;
+      --yellow:    #fde047;
+      --border:    2px solid #373a3e;
+      --shadow:    4px 4px 0 #373a3e;
+      --shadow-sm: 2px 2px 0 #373a3e;
+      --shadow-lg: 6px 6px 0 #373a3e;
+      --rule:      1px solid #373a3e;
+      --rule-lt:   1px solid #ddd;
+      --gap:       20px;
+      --ff: 'SHSCN', 'Helvetica Neue', Arial, sans-serif;
+      --ff-title: 'SHSCN', 'Helvetica Neue', Arial, sans-serif;
+    }
+
+    html { background: #e8d5b0; scroll-behavior: smooth; }
+
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--ff);
+      font-size: 15px;
+      line-height: 1.75;
+      max-width: 1200px;
+      margin: 40px auto;
+      border: 3px solid var(--black);
+      box-shadow: 8px 8px 0 var(--black);
+    }
+
+    /* ══════════════════════════════════
+       MASTHEAD
+    ══════════════════════════════════ */
+    .masthead {
+      background: var(--white);
+      border-bottom: 3px solid var(--black);
+      padding: 0;
+    }
+
+    .mast-top {
+      display: flex;
+      align-items: stretch;
+      justify-content: space-between;
+      border-bottom: 2px solid var(--black);
+    }
+
+    .mast-top-left {
+      padding: 8px 18px;
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--ink3);
+      border-right: 2px solid var(--black);
+      display: flex;
+      align-items: center;
+    }
+
+    .mast-top-right {
+      padding: 8px 18px;
+      font-size: 10.5px;
+      color: var(--ink3);
+      text-align: right;
+      line-height: 1.6;
+      display: flex;
+      align-items: center;
+    }
+
+    .mast-title-row {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: center;
+      padding: 16px 24px;
+      gap: 0;
+    }
+
+    .mast-vol {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink3);
+      line-height: 1.5;
+    }
+
+    .mast-name {
+      text-align: center;
+      font-size: clamp(38px, 6.5vw, 72px);
+      font-weight: 900;
+      font-family: var(--ff-title);
+      letter-spacing: 0.04em;
+      line-height: 1.1;
+      color: var(--ink);
+    }
+
+    .mast-name .hi {
+      /* lime underline on the accent word */
+      display: inline;
+      background: var(--orange);
+      padding: 0 4px;
+    }
+
+    .mast-right-col {
+      text-align: right;
+      font-size: 11px;
+      color: var(--ink3);
+      line-height: 1.6;
+    }
+
+    /* nav strip */
+    .mast-nav {
+      background: var(--black);
+      color: var(--white);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0;
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .mast-nav a,
+    .mast-nav span {
+      padding: 7px 18px;
+      border-right: 1px solid #444;
+      color: inherit;
+      text-decoration: none;
+      cursor: pointer;
+      position: relative;
+      transition: background 0.25s, color 0.25s, box-shadow 0.25s;
+    }
+    .mast-nav a:last-child,
+    .mast-nav span:last-child { border-right: none; }
+    .mast-nav a:hover { background: #4a4d52; }
+    .mast-nav a.active,
+    .mast-nav span.active {
+      background: var(--orange);
+      color: var(--black);
+      font-weight: 900;
+      box-shadow: inset 0 -3px 0 var(--black);
+    }
+
+    /* ══════════════════════════════════
+       LEAD BANNER
+    ══════════════════════════════════ */
+    .lead-banner {
+      background: var(--orange);
+      border-bottom: 3px solid var(--black);
+      padding: 28px 32px 24px;
+    }
+
+    .lead-kicker {
+      font-size: 10px;
+      font-weight: 900;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--ink);
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .lead-kicker::before {
+      content: '';
+      display: inline-block;
+      width: 20px;
+      height: 3px;
+      background: var(--black);
+    }
+
+    .lead-headline {
+      font-size: clamp(22px, 3.2vw, 38px);
+      font-weight: 900;
+      font-family: var(--ff-title);
+      line-height: 1.25;
+      letter-spacing: 0.01em;
+      color: var(--black);
+      margin-bottom: 16px;
+      max-width: 860px;
+    }
+
+    .lead-deck {
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--ink2);
+      max-width: 680px;
+      line-height: 1.55;
+    }
+
+    /* ══════════════════════════════════
+       PAGE BODY
+    ══════════════════════════════════ */
+    .page {
+      padding: 0 28px 44px;
+      background: var(--bg);
+    }
+
+    /* ── Section header bar ── */
+    .sec-bar {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin: 28px 0 20px;
+      border-top: 3px solid var(--black);
+      border-bottom: 2px solid var(--black);
+      padding: 6px 0;
+      scroll-margin-top: 48px;
+      transition: border-color 0.3s, box-shadow 0.3s;
+    }
+    .sec-bar.highlight {
+      border-top-color: var(--orange);
+      box-shadow: 0 -3px 0 var(--orange);
+    }
+
+    .sec-tag {
+      background: var(--black);
+      color: var(--white);
+      font-size: 10px;
+      font-weight: 900;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      flex-shrink: 0;
+    }
+
+    .sec-tag.lime {
+      background: var(--black);
+      color: var(--orange);
+    }
+
+    .sec-title {
+      font-size: 13px;
+      font-weight: 900;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--ink);
+    }
+
+    .sec-count {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ink4);
+      font-family: 'Courier New', monospace;
+      margin-left: auto;
+    }
+
+    /* ══════════════════════════════════
+       COLUMN GRIDS
+    ══════════════════════════════════ */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 0;
+      border: 2px solid var(--black);
+      background: var(--black); /* gap color */
+    }
+
+    .grid-2-1 {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 0;
+      border: 2px solid var(--black);
+      background: var(--black);
+    }
+
+    .gcol {
+      background: var(--white);
+      padding: 28px 24px;
+      /* columns separated by 2px black gap via grid background */
+    }
+    .gcol + .gcol {
+      margin-left: 2px;
+    }
+
+    /* second row of 3 */
+    .grid-3-row2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 0;
+      border: 2px solid var(--black);
+      border-top: none;
+      background: var(--black);
+      margin-top: 2px; /* visual separation from row above inside same outer border, reuse border */
+    }
+
+    /* span helpers */
+    .span-2 { grid-column: span 2; }
+    .span-3 { grid-column: span 3; }
+
+    /* ══════════════════════════════════
+       ARTICLE CARD — inside a gcol
+    ══════════════════════════════════ */
+    .art-kicker {
+      font-size: 9.5px;
+      font-weight: 900;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--ink3);
+      margin-bottom: 5px;
+    }
+
+    .art-hed {
+      font-size: 18px;
+      font-weight: 700;
+      font-family: var(--ff-title);
+      line-height: 1.35;
+      letter-spacing: 0.01em;
+      color: var(--ink);
+      margin-bottom: 10px;
+    }
+    .art-hed.lg { font-size: 22px; }
+    .art-hed.sm { font-size: 15px; }
+
+    .art-deck {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--ink2);
+      line-height: 1.5;
+      margin-bottom: 8px;
+      font-style: italic;
+    }
+
+    .byline {
+      font-size: 10px;
+      font-weight: 900;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--ink3);
+      margin-bottom: 10px;
+      padding-bottom: 8px;
+      border-bottom: var(--rule);
+    }
+
+    .byline .handle {
+      font-weight: 500;
+      font-style: italic;
+      text-transform: none;
+      letter-spacing: 0;
+      color: var(--ink4);
+    }
+
+    .byline .ts {
+      font-size: 9.5px;
+      font-weight: 400;
+      color: var(--ink4);
+      margin-left: 4px;
+    }
+
+    .art-body {
+      font-size: 14px;
+      color: var(--ink2);
+      line-height: 1.8;
+    }
+
+    .art-divider {
+      border: none;
+      border-top: var(--rule-lt);
+      margin: 14px 0;
+    }
+
+    /* ── Tweet original block ── */
+    .tweet-orig {
+      border: 2px solid var(--black);
+      background: var(--bg);
+      padding: 10px 12px;
+      margin: 10px 0;
+      font-size: 12.5px;
+      color: var(--ink3);
+      line-height: 1.6;
+      font-style: italic;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .tweet-orig a {
+      display: block;
+      margin-top: 6px;
+      font-size: 10px;
+      font-style: normal;
+      font-weight: 900;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--ink4);
+      text-decoration: none;
+    }
+    .tweet-orig a:hover { text-decoration: underline; }
+
+    /* ── Pull quote ── */
+    .pull {
+      border-top: 3px solid var(--black);
+      border-bottom: 3px solid var(--black);
+      padding: 10px 0;
+      margin: 14px 0;
+    }
+    .pull p {
+      font-size: 14.5px;
+      font-weight: 900;
+      line-height: 1.3;
+      letter-spacing: -0.01em;
+      color: var(--ink);
+    }
+
+    /* ── Summary box ── */
+    .sumbox {
+      border: 2px solid var(--black);
+      background: var(--white);
+      box-shadow: var(--shadow-sm);
+      padding: 9px 12px;
+      margin: 10px 0;
+    }
+    .sumbox .lbl {
+      font-size: 9px;
+      font-weight: 900;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--ink3);
+      margin-bottom: 4px;
+      padding-bottom: 4px;
+      border-bottom: 1px solid #ddd;
+    }
+    .sumbox p {
+      font-size: 12.5px;
+      color: var(--ink);
+      line-height: 1.6;
+    }
+
+    /* highlight sumbox */
+    .sumbox.lime {
+      background: var(--orange-pale);
+      border-left: 3px solid var(--orange);
+      border-color: var(--black);
+    }
+    .sumbox.lime .lbl { border-bottom-color: rgba(0,0,0,0.15); color: var(--ink2); }
+    .sumbox.lime p { color: var(--ink); }
+
+    /* ── Engagement ── */
+    .engage {
+      display: flex;
+      gap: 12px;
+      margin-top: 8px;
+      font-size: 10px;
+      color: var(--ink4);
+      font-family: 'Courier New', monospace;
+      font-weight: 700;
+    }
+
+    /* ── Inline code ── */
+    code {
+      font-family: 'Courier New', monospace;
+      font-size: 12px;
+      background: var(--orange-pale);
+      padding: 1px 5px;
+      border: 1px solid var(--black);
+      font-weight: 700;
+    }
+
+    /* ══════════════════════════════════
+       FEATURE / PODCAST
+    ══════════════════════════════════ */
+    .feature-wrap {
+      border: 2px solid var(--black);
+      box-shadow: var(--shadow-lg);
+      margin-top: 0;
+      background: var(--white);
+    }
+
+    .feature-hero {
+      background: var(--orange-pale);
+      border-bottom: 2px solid var(--black);
+      padding: 24px 24px 20px;
+    }
+
+    .feat-kicker {
+      font-size: 10px;
+      font-weight: 900;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--ink2);
+      margin-bottom: 8px;
+    }
+
+    .feat-hed {
+      font-size: clamp(20px, 3vw, 30px);
+      font-weight: 900;
+      letter-spacing: -0.03em;
+      line-height: 1.08;
+      color: var(--black);
+      margin-bottom: 10px;
+    }
+
+    .feat-deck {
+      font-size: 14px;
+      font-weight: 500;
+      font-style: italic;
+      color: var(--ink2);
+      line-height: 1.5;
+      max-width: 680px;
+    }
+
+    .feature-body-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 0;
+      background: var(--black);
+      align-items: start;
+    }
+
+    .feat-main {
+      background: var(--white);
+      padding: 22px 22px 22px 24px;
+      max-height: 560px;
+      overflow-y: auto;
+      scrollbar-width: thin;
+      scrollbar-color: var(--orange) var(--bg);
+    }
+    .feat-main::-webkit-scrollbar { width: 6px; }
+    .feat-main::-webkit-scrollbar-track { background: var(--bg); }
+    .feat-main::-webkit-scrollbar-thumb { background: var(--orange); border-radius: 3px; }
+
+    .feat-sidebar {
+      background: var(--bg);
+      padding: 22px 20px;
+      margin-left: 2px;
+      max-height: 560px;
+      overflow-y: auto;
+      scrollbar-width: thin;
+      scrollbar-color: var(--orange) var(--bg);
+    }
+    .feat-sidebar::-webkit-scrollbar { width: 6px; }
+    .feat-sidebar::-webkit-scrollbar-track { background: var(--bg); }
+    .feat-sidebar::-webkit-scrollbar-thumb { background: var(--orange); border-radius: 3px; }
+
+    .feat-body {
+      font-size: 13.5px;
+      color: var(--ink2);
+      line-height: 1.7;
+      margin-bottom: 14px;
+    }
+
+    .feat-body .drop::first-letter {
+      font-size: 3.5em;
+      font-weight: 900;
+      float: left;
+      line-height: 0.8;
+      margin-right: 5px;
+      margin-top: 5px;
+      color: var(--black);
+      background: var(--orange);
+      padding: 0 3px;
+    }
+
+    .feat-pull {
+      border-top: 3px solid var(--black);
+      border-bottom: 3px solid var(--black);
+      padding: 10px 0;
+      margin: 16px 0;
+    }
+    .feat-pull p {
+      font-size: 16px;
+      font-weight: 900;
+      line-height: 1.25;
+      color: var(--ink);
+      letter-spacing: -0.02em;
+    }
+
+    /* keypoints sidebar */
+    .kp-header {
+      font-size: 9.5px;
+      font-weight: 900;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--ink3);
+      margin-bottom: 14px;
+      padding-bottom: 6px;
+      border-bottom: 2px solid var(--black);
+    }
+
+    .kp {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 14px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid #ccc;
+    }
+    .kp:last-of-type { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+
+    .kp-n {
+      font-size: 30px;
+      font-weight: 900;
+      line-height: 1;
+      color: #ccc;
+      font-family: 'Courier New', monospace;
+      flex-shrink: 0;
+      width: 26px;
+    }
+
+    .kp-t {
+      font-size: 12.5px;
+      color: var(--ink2);
+      line-height: 1.6;
+    }
+    .kp-t strong { color: var(--ink); font-weight: 700; }
+
+    .feat-meta {
+      font-size: 10px;
+      color: var(--ink4);
+      line-height: 1.7;
+      border-top: 2px solid var(--black);
+      padding-top: 12px;
+      margin-top: 14px;
+    }
+    .feat-meta strong { color: var(--ink3); font-weight: 700; }
+    .feat-meta a { color: inherit; }
+    .feat-meta a:hover { text-decoration: underline; }
+
+    /* ══════════════════════════════════
+       FOOTER
+    ══════════════════════════════════ */
+    .site-footer {
+      background: var(--black);
+      color: var(--white);
+      padding: 18px 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .footer-motto {
+      font-size: 14px;
+      font-weight: 900;
+      letter-spacing: -0.01em;
+    }
+    .footer-motto em {
+      color: var(--orange);
+      font-style: normal;
+    }
+
+    .footer-note {
+      font-size: 10px;
+      color: #888;
+      text-align: right;
+      line-height: 1.7;
+    }
+
+    /* ── Speed Read ── */
+    .speed-read {
+      border: 2px solid var(--black);
+      box-shadow: var(--shadow);
+      background: var(--white);
+      margin: 24px 0 4px;
+    }
+    .speed-read-hd {
+      background: var(--orange);
+      border-bottom: 2px solid var(--black);
+      padding: 7px 16px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .sr-label {
+      font-size: 10px;
+      font-weight: 900;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--black);
+    }
+    .sr-time {
+      font-size: 10px;
+      font-weight: 700;
+      color: var(--ink2);
+      font-family: 'Courier New', monospace;
+      letter-spacing: 0.1em;
+    }
+    .speed-items {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 0;
+    }
+    .sp-item {
+      background: var(--white);
+      padding: 14px 18px;
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      border-right: 1px solid #ddd;
+    }
+    .sp-item:last-child { border-right: none; }
+    .sp-n {
+      font-size: 32px;
+      font-weight: 900;
+      line-height: 1;
+      color: var(--orange);
+      font-family: 'Courier New', monospace;
+      flex-shrink: 0;
+      width: 28px;
+      margin-top: 2px;
+      -webkit-text-stroke: 1px var(--black);
+    }
+    .sp-t {
+      font-size: 13px;
+      line-height: 1.55;
+      color: var(--ink2);
+      font-weight: 500;
+    }
+    .sp-t strong { color: var(--ink); }
+
+    /* ── Responsive ── */
+    @media (max-width: 780px) {
+      body { margin: 0; box-shadow: none; }
+      .grid-3, .grid-3-row2, .grid-2-1, .feature-body-grid {
+        display: block;
+        background: transparent;
+      }
+      .gcol, .feat-main, .feat-sidebar {
+        border: 2px solid var(--black);
+        margin-bottom: 12px;
+        box-shadow: var(--shadow-sm);
+      }
+      .gcol + .gcol { margin-left: 0; }
+      .page { padding: 0 14px 28px; }
+      .mast-title-row { grid-template-columns: 1fr; text-align: center; gap: 8px; }
+      .mast-vol, .mast-right-col { text-align: center; }
+    }
+
+    /* ══ TAB 面板 ══ */
+    .tab-panel { display: none; }
+    .tab-panel.active { display: block; }
+
+    /* 总览区（始终可见）*/
+    .page-overview { padding: 0 28px 44px; background: var(--bg); }
+
+    /* ── 历史版本栏 ── */
+    .history-bar {
+      background: var(--white);
+      border-bottom: 2px solid var(--black);
+      padding: 7px 24px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      font-size: 11px;
+    }
+    .history-bar-label {
+      font-weight: 900;
+      color: var(--ink3);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-right: 4px;
+      flex-shrink: 0;
+    }
+    .history-bar a {
+      display: inline-block;
+      padding: 2px 9px;
+      border: 1.5px solid var(--black);
+      font-weight: 700;
+      color: var(--ink2);
+      text-decoration: none;
+      background: var(--bg);
+      box-shadow: 1px 1px 0 var(--black);
+    }
+    .history-bar a:hover { background: var(--orange); color: #fff; border-color: var(--orange); }
+    .history-bar a.current {
+      background: var(--orange);
+      color: #fff;
+      border-color: var(--orange);
+      pointer-events: none;
+    }
+
+    /* Tab 导航激活色改为橙色 */
+    .mast-nav a.active,
+    .mast-nav span.active {
+      background: var(--orange) !important;
+      color: #fff !important;
+      font-weight: 900;
+      box-shadow: inset 0 -3px 0 var(--black);
+    }
+  </style>
+</head>
+<body>
+
+<!-- ══ MASTHEAD ══ -->
+<header class="masthead">
+  <div class="mast-top">
+    <span class="mast-top-left">AI Signal · Builder 动态 · 每日精选</span>
+    <div class="mast-top-right">Vol. I &nbsp;·&nbsp; No. 217 &nbsp;·&nbsp; 2026年12月12日 · 星期五</div>
+  </div>
+
+  <div class="mast-title-row">
+    <div class="mast-vol">
+      晨版 · Morning Edition<br>
+      Builder 动态 · 每日精选<br>
+      精选 15 位 Builder
+    </div>
+    <div class="mast-name">
+      AI&nbsp;<span class="hi">SIGNAL</span>
+    </div>
+    <div class="mast-right-col">
+      X 动态 · 38 篇<br>
+      播客专题 · 1 期<br>
+      深度摘要 · 全文
+    </div>
+  </div>
+
+  <!-- 历史版本 -->
+  <div class="history-bar">
+    <span class="history-bar-label">历史版本</span>
+    <a href="./index.html" class="current">2026-12-12 · 最新</a>
+    <a href="./2026-12-11.html">2026-12-11</a>
+    <a href="./2026-12-10.html">2026-12-10</a>
+    <a href="./2026-12-09.html">2026-12-09</a>
+    <a href="./2026-12-08.html">2026-12-08</a>
+    <a href="./2026-12-07.html">2026-12-07</a>
+    <a href="./2026-12-06.html">2026-12-06</a>
+  </div>
+  <nav class="mast-nav" id="main-nav">
+    <a href="#" data-tab="china" class="active">国内 AI 前线</a>
+    <a href="#" data-tab="global">海外 Builder 动态</a>
+    <a href="#" data-tab="podcast">播客专题</a>
+  </nav>
+</header>
+
+<!-- ══ LEAD BANNER ══ -->
+<div class="lead-banner">
+  <div class="lead-kicker">头版头条 &nbsp;·&nbsp; Today's Signal</div>
+  <h1 class="lead-headline">每款软件都要重写，周期压到天级</h1>
+  <p class="lead-deck">Factory 48 小时交付量子加密迁移工具，重写正在从年度项目变成日常动作。</p>
+</div>
+
+<!-- Tab 面板：国内资讯 -->
+<div class="tab-panel page" id="panel-china">
+  
+  <div class="sec-bar">
+    <span class="sec-tag">中文圈</span>
+    <span class="sec-title">国内 AI 前线</span>
+    <span class="sec-count">公开来源 · 每日更新</span>
+  </div>
+  <div class="grid-3" style="display:grid;grid-template-columns:1fr;gap:0;border:2px solid var(--black);background:var(--black);">
+    <div class="gcol">
+      <div class="art-kicker">系统说明</div>
+      <h3 class="art-hed">无法提供近期资讯</h3>
+      <div class="art-body" style="margin:10px 0;">我的知识截止至2024年6月，无法获取2026年12月12日前后真实新闻；为避免编造，不输出未经验证的资讯。</div>
+      
+      
+      <div style="margin-top:10px;font-size:11px;font-weight:900;letter-spacing:0.06em;">
+        来源：<a href="https://www.google.com/search?q=%E6%97%A0%E6%B3%95%E6%8F%90%E4%BE%9B%E8%BF%91%E6%9C%9F%E8%B5%84%E8%AE%AF%20%E7%B3%BB%E7%BB%9F%E8%AF%B4%E6%98%8E" target="_blank" style="color:var(--orange);text-decoration:underline;">系统说明 ↗</a>
+      </div>
+    </div></div>
+</div>
+
+<!-- Tab 面板：海外 Builder -->
+<div class="tab-panel page" id="panel-global">
+
+  <!-- ══ 30-SEC SPEED READ ══ -->
+  <div class="speed-read">
+    <div class="speed-read-hd">
+      <span class="sr-label">30 秒速览</span>
+      <span class="sr-time">/ TODAY'S BRIEF</span>
+    </div>
+    <div class="speed-items">
+      
+    <div class="sp-item">
+      <div class="sp-n">1</div>
+      <div class="sp-t"><strong>Aaron Levie：</strong>别再给 agent 套精确流程，拆掉脚手架，交给沙箱和 eval。</div>
+    </div>
+    <div class="sp-item">
+      <div class="sp-n">2</div>
+      <div class="sp-t"><strong>Madhu Guru：</strong>文档版本多不等于好，瓶颈在收敛判断，不在生成速度。</div>
+    </div>
+    <div class="sp-item">
+      <div class="sp-n">3</div>
+      <div class="sp-t"><strong>Nan Yu：</strong>别只分发软件，发一份 spec，让用户用本地 codex 自己建。</div>
+    </div>
+    </div>
+  </div>
+
+  <!-- ══ QUOTE OF THE DAY ══ -->
+  <div class="qotd-wrap">
+    <div class="qotd-label">「一句话」 of the day</div>
+    <blockquote class="qotd">写代码从来不是最难的部分，真正卡住你的是交付太慢。</blockquote>
+    <div class="qotd-attr">Matan Grinberg · @matangrinberg</div>
+  </div>
+
+  <!-- ══ EDITORIAL + TAGS ══ -->
+  <div class="editorial-row">
+    <div class="editorial-box">
+      <div class="editorial-label">📝 主编按语</div>
+      <p class="editorial-text">今天三条线指向同一件事：生成不再是瓶颈。Matan 说重写要压到天级，Levie 说要拆掉脚手架，Madhu 说版本多不等于产出好。判断和收敛，才是你该投的地方。</p>
+    </div>
+    <div class="tags-box">
+      <div class="editorial-label">🏷️ 本期标签</div>
+      <div class="tags-list">
+        <span class="tag">#软件重写</span>
+        <span class="tag">#Agent工作流</span>
+        <span class="tag">#模型代际差</span>
+        <span class="tag">#可塑软件</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══ SECTION 01 · X 动态 ══ -->
+  <div class="sec-bar" id="sec-x">
+    <span class="sec-tag">X / Twitter</span>
+    <span class="sec-title">Builder 动态</span>
+    <span class="sec-count">今日 15 位 builder · 38 条推文</span>
+  </div>
+
+  <div class="grid-3">
+    <div class="gcol">
+      <div class="art-kicker">AI 动态 · X Signal</div>
+      <h2 class="art-hed sm">Swyx 上线了 AI tracker</h2>
+      <div class="byline">
+        Swyx
+        <span class="handle">@swyx</span>
+        <span class="ts">2026-12-11</span>
+      </div>
+      
+      <div class="tweet-orig">
+        our ai tracker is here https://t.co/HTU80myqR0
+        <a href="https://x.com/swyx/status/2131522834652692482" target="_blank">↗ 查看原推</a>
+      </div>
+      <div class="sumbox lime">
+        <div class="lbl">中文摘要</div>
+        <p>Swyx 上线了 AI tracker。他回应 Pangram 相关讨论时给出判断：AI 垃圾内容不是新问题，slop 一直存在，关键是找到信号。对做产品的人来说，重点不是再做一个内容生成器，而是建立从噪声里筛出有效信息的机制。</p>
+      </div>
+      
+      <div class="sumbox" style="border-left:3px solid var(--orange);background:var(--white);margin-top:8px;">
+        <div class="lbl" style="color:var(--orange);">🧭 顾问有话说</div>
+        <p>生成成本下降后，咨询交付的稀缺能力会从写报告转向建立筛选、验证和归因机制；把“找信号”做成可复用方法，比再堆一个内容工具更有经营价值。</p>
+      </div>
+      <div class="engage">❤ 3 &nbsp;↻ 0 &nbsp;💬 1</div>
+    </div>
+    <div class="gcol">
+      <div class="art-kicker">AI 动态 · X Signal</div>
+      <h2 class="art-hed sm">OpenAI 发布 GPT-6.3 Astra，Thibault Sottiaux 提到一个实用技巧：明确告诉模型时间约束，比如「2 分钟内给我」或「你有 20 分钟，不急，我要打磨好」，输出质量会明显不同</h2>
+      <div class="byline">
+        Thibault Sottiaux
+        <span class="handle">@thsottiaux</span>
+        <span class="ts">2026-12-11</span>
+      </div>
+      
+      <div class="tweet-orig">
+        Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 
+
+Another fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11.
+
+Two rea…
+        <a href="https://x.com/thsottiaux/status/2131494304573215049" target="_blank">↗ 查看原推</a>
+      </div>
+      <div class="sumbox lime">
+        <div class="lbl">中文摘要</div>
+        <p>OpenAI 发布 GPT-6.3 Astra，Thibault Sottiaux 提到一个实用技巧：明确告诉模型时间约束，比如「2 分钟内给我」或「你有 20 分钟，不急，我要打磨好」，输出质量会明显不同。他还透露 Astra 的使用量是原来的 3 倍，重置额度的影响也随之放大。当天正好是 OpenAI 成立 11 周年。</p>
+      </div>
+      
+      <div class="sumbox" style="border-left:3px solid var(--orange);background:var(--white);margin-top:8px;">
+        <div class="lbl" style="color:var(--orange);">🧭 顾问有话说</div>
+        <p>把「交付时限」和「质量预期」作为显式参数写进提示词，就意味着客户期望管理这一咨询核心环节可以被标准化、被产品化；项目交付中，对节奏与精度的权衡，正从顾问的经验判断转为可配置的输入项。</p>
+      </div>
+      <div class="engage">❤ 16953 &nbsp;↻ 931 &nbsp;💬 1858</div>
+    </div>
+    <div class="gcol">
+      <div class="art-kicker">AI 动态 · X Signal</div>
+      <h2 class="art-hed sm">Peter Yang 让号称 AGI 的 Astra 6.3 用 threeJS 和 Blender 还原 GTA 6 预告片场景，结果只算及格，低于预期</h2>
+      <div class="byline">
+        Peter Yang
+        <span class="handle">@petergyang</span>
+        <span class="ts">2026-12-12</span>
+      </div>
+      
+      <div class="tweet-orig">
+        Since everyone is saying how Astra 6.3 is AGI, I asked it to recreate 4 scenes from the GTA 6 trailer using threeJS and Blender. 
+
+I pointed it to the video trailer itself, set it …
+        <a href="https://x.com/petergyang/status/2131582821026369825" target="_blank">↗ 查看原推</a>
+      </div>
+      <div class="sumbox lime">
+        <div class="lbl">中文摘要</div>
+        <p>Peter Yang 让号称 AGI 的 Astra 6.3 用 threeJS 和 Blender 还原 GTA 6 预告片场景，结果只算及格，低于预期。他更在意的判断是：99% 的 AI 生成内容止步于 20 秒的 Twitter 演示，没人真把它做成可玩、能上架的游戏。AI 再强，也替代不了 5000 人花 10 年打磨出来的作品。</p>
+      </div>
+      
+      <div class="sumbox" style="border-left:3px solid var(--orange);background:var(--white);margin-top:8px;">
+        <div class="lbl" style="color:var(--orange);">🧭 顾问有话说</div>
+        <p>AI 生成内容的真正瓶颈不在生成质量，而在从 demo 到可运营产品的转化率。咨询公司交付 AI 项目时同样踩这个坑：漂亮的 POC 是能力展示，不是可续约的产品，停留在演示层面的交付模式在客户预算收紧时最先被砍。</p>
+      </div>
+      <div class="engage">❤ 171 &nbsp;↻ 2 &nbsp;💬 76</div>
+    </div></div>
+<div class="grid-3-row2">
+    <div class="gcol">
+      <div class="art-kicker">AI 动态 · X Signal</div>
+      <h2 class="art-hed sm">Nan Yu 判断单机软件的分发方式要变了：模型能力已经够强，最有效的做法是给别人一份足够完整的 spec，让对方直接用自己机器上的 codex 构建出来</h2>
+      <div class="byline">
+        Nan Yu
+        <span class="handle">@thenanyu</span>
+        <span class="ts">2026-12-11</span>
+      </div>
+      
+      <div class="tweet-orig">
+        old gf and new gf are friends https://t.co/1Skr2Yf0FU
+        <a href="https://x.com/thenanyu/status/2131495587371712803" target="_blank">↗ 查看原推</a>
+      </div>
+      <div class="sumbox lime">
+        <div class="lbl">中文摘要</div>
+        <p>Nan Yu 判断单机软件的分发方式要变了：模型能力已经够强，最有效的做法是给别人一份足够完整的 spec，让对方直接用自己机器上的 codex 构建出来。用户如果对默认效果不满意，再补几句 prompt 就能改成自己想要的。他把这叫真正的可塑软件，而不是那种怎么拼都拼不合身的零件堆。</p>
+      </div>
+      
+      <div class="sumbox" style="border-left:3px solid var(--orange);background:var(--white);margin-top:8px;">
+        <div class="lbl" style="color:var(--orange);">🧭 顾问有话说</div>
+        <p>软件交付物从成品变成可再生成的规格说明，将直接冲击咨询公司以人天计价的系统实施业务：客户买的不再是配置好的系统，而是能自行复现的规格。咨询公司的交付能力重心会从实施配置转向业务规格的精确编写与验证，按人头收费的定价模型难以维持。</p>
+      </div>
+      <div class="engage">❤ 114 &nbsp;↻ 0 &nbsp;💬 4</div>
+    </div>
+    <div class="gcol">
+      <div class="art-kicker">AI 动态 · X Signal</div>
+      <h2 class="art-hed sm">Madhu Guru 用段子对比两种写文档方式：把想法丢给 AI、并行开多个 agent、反复挑刺，三天 50 版后还是自己写；而一开始就自己写的人一天完成，却被叫“boomer”</h2>
+      <div class="byline">
+        Madhu Guru
+        <span class="handle">@realmadhuguru</span>
+        <span class="ts">2026-12-11</span>
+      </div>
+      
+      <div class="tweet-orig">
+        How to write docs in 2026:
+
+Based:
+Dump your thoughts into AI.
+Kick off multiple parallel agents.
+Give increasingly nitpicky feedback.
+3 days and 50 versions later, give up and wri…
+        <a href="https://x.com/realmadhuguru/status/2131527015643902347" target="_blank">↗ 查看原推</a>
+      </div>
+      <div class="sumbox lime">
+        <div class="lbl">中文摘要</div>
+        <p>Madhu Guru 用段子对比两种写文档方式：把想法丢给 AI、并行开多个 agent、反复挑刺，三天 50 版后还是自己写；而一开始就自己写的人一天完成，却被叫“boomer”。他讽刺的是 agent 工作流的表演性：版本很多、过程很忙，不等于产出更好。对做 AI 工具的人，这说明文档场景的瓶颈仍在判断和收敛，不在生成速度。</p>
+      </div>
+      
+      <div class="sumbox" style="border-left:3px solid var(--orange);background:var(--white);margin-top:8px;">
+        <div class="lbl" style="color:var(--orange);">🧭 顾问有话说</div>
+        <p>这条段子点出咨询交付中的一个真问题：多 agent 并行会放大草稿数量，但客户买单的是收敛后的判断，不是过程热度。咨询公司若把 AI 转型等同于铺工具和堆版本，最后仍需资深顾问返工，反而暴露方法论没有重构。</p>
+      </div>
+      <div class="engage">❤ 121 &nbsp;↻ 5 &nbsp;💬 13</div>
+    </div>
+    <div class="gcol">
+      <div class="art-kicker">AI 动态 · X Signal</div>
+      <h2 class="art-hed sm">Google Labs 的 Project Genie 开放给所有人直接体验，不用订阅或邀请，登录后就能进入实时会话，和其他人一起推动事件走向</h2>
+      <div class="byline">
+        Google Labs
+        <span class="handle">@GoogleLabs</span>
+        <span class="ts">2026-12-11</span>
+      </div>
+      
+      <div class="tweet-orig">
+        Did you know that anyone can experience Project Genie live? No subscription or invite required!
+
+Just sign in, drop into a live session, and help steer events in real time alongsid…
+        <a href="https://x.com/GoogleLabs/status/2131529602875174973" target="_blank">↗ 查看原推</a>
+      </div>
+      <div class="sumbox lime">
+        <div class="lbl">中文摘要</div>
+        <p>Google Labs 的 Project Genie 开放给所有人直接体验，不用订阅或邀请，登录后就能进入实时会话，和其他人一起推动事件走向。Google AI Ultra 订阅用户还能挑选直播应用自己开播。想试可直接点链接。</p>
+      </div>
+      
+      <div class="engage">❤ 165 &nbsp;↻ 14 &nbsp;💬 9</div>
+    </div></div>
+<div class="grid-3-row2">
+    <div class="gcol">
+      <div class="art-kicker">AI 动态 · X Signal</div>
+      <h2 class="art-hed sm">Amjad Masad 说 Replit 一直在帮客户找&quot;最便宜价格下的最优 token&quot;，把模型路由和成本控制当成产品能力本身来做，而不是让用户自己比价</h2>
+      <div class="byline">
+        Amjad Masad
+        <span class="handle">@amasad</span>
+        <span class="ts">2026-12-11</span>
+      </div>
+      
+      <div class="tweet-orig">
+        I have an ML project that hit a plateau, and the models from the last 3 generations made no progress, but 6.3 Astra finally broke through! https://t.co/g9HCBcEMLM
+        <a href="https://x.com/amasad/status/2131534965041205721" target="_blank">↗ 查看原推</a>
+      </div>
+      <div class="sumbox lime">
+        <div class="lbl">中文摘要</div>
+        <p>Amjad Masad 说 Replit 一直在帮客户找&quot;最便宜价格下的最优 token&quot;，把模型路由和成本控制当成产品能力本身来做，而不是让用户自己比价。他另外转了一位用户的反馈：一个 ML 项目连续三代模型都没突破瓶颈，换到 6.3 Astra 后才跑通。两件事指向同一判断——模型代际差距是真实存在的，选对模型能直接决定项目死活，而这件事正被平台收进产品里。</p>
+      </div>
+      
+      <div class="sumbox" style="border-left:3px solid var(--orange);background:var(--white);margin-top:8px;">
+        <div class="lbl" style="color:var(--orange);">🧭 顾问有话说</div>
+        <p>模型选型与 token 成本优化正被平台层产品化，客户不再需要外部顾问来做价格与性能的横向比较，咨询在模型层面的介入空间因此收窄。真正剩下的价值在流程重构与数据资产治理，而非替客户挑模型。</p>
+      </div>
+      <div class="engage">❤ 279 &nbsp;↻ 8 &nbsp;💬 40</div>
+    </div>
+    <div class="gcol">
+      <div class="art-kicker">AI 动态 · X Signal</div>
+      <h2 class="art-hed sm">Rauch 用 NVIDIA 与大连理工的 Neural Deformable Optimizer（NeDO）做了一个 Vercel 商店 demo，布料物理模拟直接在浏览器里实时跑，他称这是近期最漂亮的开源研究之一</h2>
+      <div class="byline">
+        Guillermo Rauch
+        <span class="handle">@rauchg</span>
+        <span class="ts">2026-12-11</span>
+      </div>
+      
+      <div class="tweet-orig">
+        The shipping acceleration at Vercel is genuinely astonishing. And the more we use Vercel to build Vercel, the faster we get. Remember when people questioned whether AI for coding w…
+        <a href="https://x.com/rauchg/status/2131440812827525386" target="_blank">↗ 查看原推</a>
+      </div>
+      <div class="sumbox lime">
+        <div class="lbl">中文摘要</div>
+        <p>Rauch 用 NVIDIA 与大连理工的 Neural Deformable Optimizer（NeDO）做了一个 Vercel 商店 demo，布料物理模拟直接在浏览器里实时跑，他称这是近期最漂亮的开源研究之一。另一条推文回应了当年有人质疑 AI 写代码是否有用：Vercel 现在用 Vercel 造 Vercel，发布节奏越跑越快，工具与产出已经互为飞轮。</p>
+      </div>
+      
+      <div class="sumbox" style="border-left:3px solid var(--orange);background:var(--white);margin-top:8px;">
+        <div class="lbl" style="color:var(--orange);">🧭 顾问有话说</div>
+        <p>AI 编码工具的价值不在个人提效，而在把产品团队的迭代周期压到能产生复利；咨询交付若仍按季度切分里程碑，卖的往往是客户自己已经能跑完的环节。</p>
+      </div>
+      <div class="engage">❤ 426 &nbsp;↻ 10 &nbsp;💬 95</div>
+    </div>
+    <div class="gcol">
+      <div class="art-kicker">AI 动态 · X Signal</div>
+      <h2 class="art-hed sm">做 agent 的思路正在反转：以前必须给模型套精确工作流和规则，现在这些约束反而拖后腿</h2>
+      <div class="byline">
+        Aaron Levie
+        <span class="handle">@levie</span>
+        <span class="ts">2026-12-11</span>
+      </div>
+      
+      <div class="tweet-orig">
+        GPT-6.3 Astra is another insane jump in model progress across a variety of domains. 
+
+The biggest implication from Astra (and the latest class of models) is that anything adjacent …
+        <a href="https://x.com/levie/status/2131487204321202420" target="_blank">↗ 查看原推</a>
+      </div>
+      <div class="sumbox lime">
+        <div class="lbl">中文摘要</div>
+        <p>做 agent 的思路正在反转：以前必须给模型套精确工作流和规则，现在这些约束反而拖后腿。Levie 说团队每个季度都在拆掉旧脚手架，精力转到沙箱、更大范围的工具调用和 eval 上，终点可能是让模型包办一切，人只管领域定义、UX 和安全。他还判断 GPT-6.3 Astra 的真正冲击不在写代码本身，而在编程能力外溢到设计、网络安全、制造和生命科学。</p>
+      </div>
+      
+      <div class="sumbox" style="border-left:3px solid var(--orange);background:var(--white);margin-top:8px;">
+        <div class="lbl" style="color:var(--orange);">🧭 顾问有话说</div>
+        <p>Agent 交付的核心资产正从流程文档转向评测集与权限边界设计，咨询项目的报价基准也应从人天转向可验证的任务通过率。无法沉淀 eval 资产和实施能力的团队，其价值会被模型迭代直接吞掉。</p>
+      </div>
+      <div class="engage">❤ 262 &nbsp;↻ 19 &nbsp;💬 55</div>
+    </div></div>
+<div class="grid-3-row2">
+    <div class="gcol">
+      <div class="art-kicker">AI 动态 · X Signal</div>
+      <h2 class="art-hed sm">Garry Tan 说 Capy Captains 让他重新想清楚「软件工厂」该怎么运转，并称它在 agentic coding 上基本是当前最强的一档，值得直接拿去测自己的 agent 流水线</h2>
+      <div class="byline">
+        Garry Tan
+        <span class="handle">@garrytan</span>
+        <span class="ts">2026-12-11</span>
+      </div>
+      
+      <div class="tweet-orig">
+        Protect general purpose technologies against monopoly capture, and every American wins https://t.co/nCHrrqUJmg https://t.co/6bt3y5LF3V
+        <a href="https://x.com/garrytan/status/2131531718616400305" target="_blank">↗ 查看原推</a>
+      </div>
+      <div class="sumbox lime">
+        <div class="lbl">中文摘要</div>
+        <p>Garry Tan 说 Capy Captains 让他重新想清楚「软件工厂」该怎么运转，并称它在 agentic coding 上基本是当前最强的一档，值得直接拿去测自己的 agent 流水线。他另外明确表态：通用技术不能被垄断俘获，否则美国市场的收益分配会走偏。同时预告了下一个项目 ghardwarestack。</p>
+      </div>
+      
+      <div class="sumbox" style="border-left:3px solid var(--orange);background:var(--white);margin-top:8px;">
+        <div class="lbl" style="color:var(--orange);">🧭 顾问有话说</div>
+        <p>代理式编码工具一旦把交付的边际成本压到接近算力价格，咨询业靠人力杠杆堆收入的模式就会被客户按项目重估，合伙人需要把交付单元从人天切换为可复用的 agent 流水线，否则报价权会转移到掌握工具链的一方。</p>
+      </div>
+      <div class="engage">❤ 298 &nbsp;↻ 34 &nbsp;💬 9</div>
+    </div>
+    <div class="gcol">
+      <div class="art-kicker">AI 动态 · X Signal</div>
+      <h2 class="art-hed sm">Zara Zhang 提出一个反常识判断：AI 正把所有人变得千篇一律，内容、审美、表达方式都在向同一个平均值收敛</h2>
+      <div class="byline">
+        Zara Zhang
+        <span class="handle">@zarazhangrui</span>
+        <span class="ts">2026-12-11</span>
+      </div>
+      
+      <div class="tweet-orig">
+        AI is turning everyone into sameness
+
+People need a better way to express their individuality and taste https://t.co/DNKiNgWY8S
+        <a href="https://x.com/zarazhangrui/status/2131493777907003718" target="_blank">↗ 查看原推</a>
+      </div>
+      <div class="sumbox lime">
+        <div class="lbl">中文摘要</div>
+        <p>Zara Zhang 提出一个反常识判断：AI 正把所有人变得千篇一律，内容、审美、表达方式都在向同一个平均值收敛。她的结论是，人需要更好的方式来体现个人品味和个性，而不只是效率工具。她自己正在做的个人网站新探索，大概就是这个思路的实践：与其和 AI 比产出量，不如把「我是谁」做得更难被复制。</p>
+      </div>
+      
+      <div class="sumbox" style="border-left:3px solid var(--orange);background:var(--white);margin-top:8px;">
+        <div class="lbl" style="color:var(--orange);">🧭 顾问有话说</div>
+        <p>交付物的下限被AI拉平后，咨询公司的方法论模板本身不再构成差异化，客户付费的理由正从「谁会做」转向「谁的选择更准确、更有辨识度」。这意味着合伙人层面的审美判断与取舍能力，将比流程资产更直接地决定项目溢价。</p>
+      </div>
+      <div class="engage">❤ 165 &nbsp;↻ 10 &nbsp;💬 26</div>
+    </div>
+    <div class="gcol">
+      <div class="art-kicker">AI 动态 · X Signal</div>
+      <h2 class="art-hed sm">Nikunj 吐槽 OpenAI 的模型选择器已经失控：default、latest、6.3 Astra 并列摆着，谁也说不清哪个该用在哪</h2>
+      <div class="byline">
+        Nikunj Kothari
+        <span class="handle">@nikunj</span>
+        <span class="ts">2026-12-12</span>
+      </div>
+      
+      <div class="tweet-orig">
+        I’m excited for 6.3 Astra but @OpenAI what in the model picker is going on here..
+
+What’s default vs latest vs 6.3 Astra?
+
+Even someone like me that spends 3 hours+ a day on models…
+        <a href="https://x.com/nikunj/status/2131605451796275568" target="_blank">↗ 查看原推</a>
+      </div>
+      <div class="sumbox lime">
+        <div class="lbl">中文摘要</div>
+        <p>Nikunj 吐槽 OpenAI 的模型选择器已经失控：default、latest、6.3 Astra 并列摆着，谁也说不清哪个该用在哪。他自己每天花 3 小时以上泡在模型上，照样看不懂。这条批评的重点是产品体验：模型越发布越多，命名和分层没跟上，用户的选择成本直接转成了使用摩擦。</p>
+      </div>
+      
+      <div class="sumbox" style="border-left:3px solid var(--orange);background:var(--white);margin-top:8px;">
+        <div class="lbl" style="color:var(--orange);">🧭 顾问有话说</div>
+        <p>模型供给过剩正在把竞争重点从能力转向选择与治理，客户内部的模型选型、评测与路由规则将成为独立工作量，咨询交付物也从推荐单一模型转为建立可复用的选型与切换机制。谁能把模型评估做成客户可运营的流程，谁就能拿到长期而非一次性的预算。</p>
+      </div>
+      <div class="engage">❤ 19 &nbsp;↻ 0 &nbsp;💬 5</div>
+    </div></div>
+<div class="grid-3-row2">
+    <div class="gcol">
+      <div class="art-kicker">AI 动态 · X Signal</div>
+      <h2 class="art-hed sm">Peter Steinberger 认为 persistent reasoning 明显优于 /goal：让模型持续保持推理状态，比每轮靠命令重设目标更稳</h2>
+      <div class="byline">
+        Peter Steinberger
+        <span class="handle">@steipete</span>
+        <span class="ts">2026-12-11</span>
+      </div>
+      
+      <div class="tweet-orig">
+        persistent reasoning is way better than /goal https://t.co/0QJFL2oLM5
+        <a href="https://x.com/steipete/status/2131510053069087090" target="_blank">↗ 查看原推</a>
+      </div>
+      <div class="sumbox lime">
+        <div class="lbl">中文摘要</div>
+        <p>Peter Steinberger 认为 persistent reasoning 明显优于 /goal：让模型持续保持推理状态，比每轮靠命令重设目标更稳。做 agent 时，重点应放在维护持续上下文和约束，而不是堆一次性指令。</p>
+      </div>
+      
+      <div class="sumbox" style="border-left:3px solid var(--orange);background:var(--white);margin-top:8px;">
+        <div class="lbl" style="color:var(--orange);">🧭 顾问有话说</div>
+        <p>把目标一次性写成命令，容易掩盖上下文漂移；持久推理要求把约束、状态和验收标准常驻在循环里，咨询项目交付 agent 时应按后者设计验收与审计。</p>
+      </div>
+      <div class="engage">❤ 1183 &nbsp;↻ 37 &nbsp;💬 70</div>
+    </div>
+    <div class="gcol">
+      <div class="art-kicker">AI 动态 · X Signal</div>
+      <h2 class="art-hed sm">Dan Shipper 认为 Astra 6.3 的写作比其他前沿模型更像真人：更多用「you」、更多讲具体的事，句子短、回答也短</h2>
+      <div class="byline">
+        Dan Shipper
+        <span class="handle">@danshipper</span>
+        <span class="ts">2026-12-11</span>
+      </div>
+      
+      <div class="tweet-orig">
+        here's how Astra 6.3 writes vs other frontier models
+
+each line is a sentence as long as its word count, when a new sentence starts the line turns right. grey is meta commentary
+
+y…
+        <a href="https://x.com/danshipper/status/2131471022029160857" target="_blank">↗ 查看原推</a>
+      </div>
+      <div class="sumbox lime">
+        <div class="lbl">中文摘要</div>
+        <p>Dan Shipper 认为 Astra 6.3 的写作比其他前沿模型更像真人：更多用「you」、更多讲具体的事，句子短、回答也短。他把各家模型的句子长度画成可视化对比，结论是 Astra 的简洁既是长处也是短板。他还顺带指出 Neon 的写作节奏更耐看。</p>
+      </div>
+      
+      <div class="sumbox" style="border-left:3px solid var(--orange);background:var(--white);margin-top:8px;">
+        <div class="lbl" style="color:var(--orange);">🧭 顾问有话说</div>
+        <p>模型选型的关键标准正从能力排名转向文体适配，交付物的差异更多来自表达风格与受众匹配，而不是参数规模。咨询公司应把「按文体和客户阅读习惯分层选模型」写进交付标准，而不是全员统一用最强模型。</p>
+      </div>
+      <div class="engage">❤ 370 &nbsp;↻ 7 &nbsp;💬 18</div>
+    </div>
+    <div class="gcol">
+      <div class="art-kicker">AI 动态 · X Signal</div>
+      <h2 class="art-hed sm">Sam Altman 发帖纪念 GPT-5.2 上线一周年，顺带让人去看它的波浪模拟——一年过去，他拿出来展示的仍是模型的物理仿真效果，不是跑分</h2>
+      <div class="byline">
+        Sam Altman
+        <span class="handle">@sama</span>
+        <span class="ts">2026-12-12</span>
+      </div>
+      
+      <div class="tweet-orig">
+        GPT-5.2 launched a year ago today
+
+🫡
+        <a href="https://x.com/sama/status/2131569901655429287" target="_blank">↗ 查看原推</a>
+      </div>
+      <div class="sumbox lime">
+        <div class="lbl">中文摘要</div>
+        <p>Sam Altman 发帖纪念 GPT-5.2 上线一周年，顺带让人去看它的波浪模拟——一年过去，他拿出来展示的仍是模型的物理仿真效果，不是跑分。另外转了一条自己“很喜欢看到”的内容，没做解释。这条动态里没有任何新版本、新参数或路线图信息。</p>
+      </div>
+      
+      <div class="engage">❤ 7776 &nbsp;↻ 262 &nbsp;💬 456</div>
+    </div></div>
+
+</div><!-- /panel-global -->
+
+<!-- Tab 面板：播客专题 -->
+<div class="tab-panel page" id="panel-podcast">
+  
+  <div class="feature-wrap">
+    <div class="feature-hero">
+      <div class="feat-kicker">播客 · Podcast</div>
+      <h2 class="feat-hed">三年做到50亿美金，他说所有软件都得推倒重来</h2>
+      <p class="feat-deck" style="margin-bottom:4px;">The MAD Podcast with Matt Turck</p>
+      <p style="font-size:11px;color:var(--ink4);font-style:italic;">Every Piece of Software Will Need to Be Rewritten | Matan Grinberg (Factory)</p>
+    </div>
+    <div class="feature-body-grid">
+      <div class="feat-main">
+        <p class="feat-body drop">Matan Grinberg的判断很直接：未来六到十二个月，每一款软件都需要重写，至少部分代码要重写。这不是修辞。他创办的Factory专门做AI编程代理，三年估值冲到50亿美元。他的核心论点是，编程从来不是最难的部分，真正的问题在于软件交付的周期太慢。美国政府刚警告AI发现的加密漏洞可能威胁现有RSA标准，Factory在48小时内就开源了一个叫migrate post quantum的技能工具，让AI代理自动扫描代码库、定位脆弱加密点、提交修复PR。</p><p style="margin:10px 0;">但Matan真正想说的不是这一次加密危机。他拿黎曼猜想打比方：如果你2024年问他2026年黎曼猜想会不会被证明，他会说除非拿枪指着头否则绝无可能。现在他觉得这类突破的节奏在加快。所以企业要做的不是等这波加密迁移忙完就松口气，而是把软件更新的周期从年级压缩到天级。今天你有几个月时间修加密问题，下一次可能只有几天。</p><p style="margin:10px 0;">Factory的做法是把领域知识打包成“技能”交给AI代理。你给它一个加密迁移技能，它就去你的代码库里找弱点、改代码、提PR。Matan说大多数公司还活在“今天安全就等于未来几年安全”的幻觉里，网络安全团队可能沙盘推演过量子破译的场景，但普通工程团队根本没把持续重写当日常。这家公司赌的是：当重写变成常态，谁的工具能让代理自动完成重复性改造，谁就吃到最大一块蛋糕。三年50亿估值是这个赌注的标价。</p>
+        <div class="feat-meta">
+          <a href="https://www.youtube.com/@DataDrivenNYC/videos" target="_blank">↗ 查看原视频</a>
+        </div>
+      </div>
+      <div class="feat-sidebar">
+        <div class="kp-header">核心要点</div>
+        
+      <div class="kp">
+        <div class="kp-n">1</div>
+        <div class="kp-t">Matan Grinberg的判断很直接：未来六到十二个月，每一款软件都需要重写，至少部分代码要重写。</div>
+      </div>
+      <div class="kp">
+        <div class="kp-n">2</div>
+        <div class="kp-t">他创办的Factory专门做AI编程代理，三年估值冲到50亿美元。</div>
+      </div>
+      <div class="kp">
+        <div class="kp-n">3</div>
+        <div class="kp-t">他的核心论点是，编程从来不是最难的部分，真正的问题在于软件交付的周期太慢。</div>
+      </div>
+      <div class="kp">
+        <div class="kp-n">4</div>
+        <div class="kp-t">美国政府刚警告AI发现的加密漏洞可能威胁现有RSA标准，Factory在48小时内就开源了一个叫migrate post quantum的技能工具，让AI代理自动扫描代码库、定位脆弱加密点、提交修复PR。</div>
+      </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ FOOTER ══ -->
+<footer class="site-footer">
+  <div class="footer-motto"><em>AI Signal</em> · Builder 动态 · 每日精选</div>
+  <div class="footer-note">
+    数据来源：X 公开推文 &amp; 播客转录 &nbsp;·&nbsp; AI 辅助摘要 &nbsp;·&nbsp; 观点归属原作者<br>
+    生成日期 2026-12-12 &nbsp;·&nbsp; 第 217 期
+  </div>
+</footer>
+
+<!-- ══ Tab 切换 JS ══ -->
+<script>
+(function () {
+  var nav = document.getElementById('main-nav');
+  if (!nav) return;
+  var tabs = Array.prototype.slice.call(nav.querySelectorAll('a[data-tab]'));
+
+  function activateTab(tabId) {
+    tabs.forEach(function(t) {
+      t.classList.toggle('active', t.getAttribute('data-tab') === tabId);
+    });
+    var panels = document.querySelectorAll('.tab-panel');
+    panels.forEach(function(p) {
+      p.classList.toggle('active', p.id === 'panel-' + tabId);
+    });
+    try { sessionStorage.setItem('activeTab', tabId); } catch(e) {}
+  }
+
+  tabs.forEach(function(tab) {
+    tab.addEventListener('click', function(e) {
+      e.preventDefault();
+      activateTab(tab.getAttribute('data-tab'));
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  });
+
+  var saved;
+  try { saved = sessionStorage.getItem('activeTab'); } catch(e) {}
+  var firstTab = tabs.length ? tabs[0].getAttribute('data-tab') : null;
+  activateTab(saved && document.getElementById('panel-' + saved) ? saved : firstTab);
+})();
+</script>
+
+</body>
+</html>
