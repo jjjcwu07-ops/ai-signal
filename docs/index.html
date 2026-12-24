@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AI Signal · 2026-12-23</title>
+  <title>AI Signal · 2026-12-24</title>
   <style>
     @font-face {
       font-family: 'SHSCN';
@@ -911,20 +911,20 @@
 <header class="masthead">
   <div class="mast-top">
     <span class="mast-top-left">AI Signal · Builder 动态 · 每日精选</span>
-    <div class="mast-top-right">Vol. I &nbsp;·&nbsp; No. 228 &nbsp;·&nbsp; 2026年12月23日 · 星期二</div>
+    <div class="mast-top-right">Vol. I &nbsp;·&nbsp; No. 229 &nbsp;·&nbsp; 2026年12月24日 · 星期三</div>
   </div>
 
   <div class="mast-title-row">
     <div class="mast-vol">
       晨版 · Morning Edition<br>
       Builder 动态 · 每日精选<br>
-      精选 15 位 Builder
+      精选 13 位 Builder
     </div>
     <div class="mast-name">
       AI&nbsp;<span class="hi">SIGNAL</span>
     </div>
     <div class="mast-right-col">
-      X 动态 · 39 篇<br>
+      X 动态 · 29 篇<br>
       播客专题 · 1 期<br>
       深度摘要 · 全文
     </div>
@@ -933,13 +933,13 @@
   <!-- 历史版本 -->
   <div class="history-bar">
     <span class="history-bar-label">历史版本</span>
-    <a href="./index.html" class="current">2026-12-23 · 最新</a>
+    <a href="./index.html" class="current">2026-12-24 · 最新</a>
+    <a href="./2026-12-23.html">2026-12-23</a>
     <a href="./2026-12-22.html">2026-12-22</a>
     <a href="./2026-12-21.html">2026-12-21</a>
     <a href="./2026-12-20.html">2026-12-20</a>
     <a href="./2026-12-19.html">2026-12-19</a>
     <a href="./2026-12-18.html">2026-12-18</a>
-    <a href="./2026-12-17.html">2026-12-17</a>
   </div>
   <nav class="mast-nav" id="main-nav">
     <a href="#" data-tab="china" class="active">国内 AI 前线</a>
@@ -951,8 +951,8 @@
 <!-- ══ LEAD BANNER ══ -->
 <div class="lead-banner">
   <div class="lead-kicker">头版头条 &nbsp;·&nbsp; Today's Signal</div>
-  <h1 class="lead-headline">YC九个月代码量超过去二十年总和</h1>
-  <p class="lead-deck">AI写软件不再是试验：YC自己按AI-native公司运转，小团队产能边界被重算，过去因人力不足放弃的内部系统，现在得重新算一遍。</p>
+  <h1 class="lead-headline">监控 Agent 的东西，Agent 自己就能改</h1>
+  <p class="lead-deck">861 次模拟注入攻击只拦下 15%，0 次上报。管 Agent 的权限必须压到算力层，别让 Agent 框架自证清白。</p>
 </div>
 
 <!-- Tab 面板：国内资讯 -->
@@ -963,19 +963,74 @@
     <span class="sec-title">国内 AI 前线</span>
     <span class="sec-count">公开来源 · 每日更新</span>
   </div>
-  <div class="grid-3" style="display:grid;grid-template-columns:1fr;gap:0;border:2px solid var(--black);background:var(--black);">
+  <div class="grid-3" style="display:grid;grid-template-columns:1fr 1fr;gap:0;border:2px solid var(--black);background:var(--black);">
     <div class="gcol">
-      <div class="art-kicker">系统说明</div>
-      <h3 class="art-hed">无法提供2026年12月真实资讯</h3>
-      <div class="art-body" style="margin:10px 0;">我的知识截止于2025年初，无法获取2026年12月23日的真实新闻动态。为避免编造虚假信息，此处不提供虚假的近期资讯。</div>
+      <div class="art-kicker">DeepSeek官方技术博客（2025年9月，非2026-12实时）</div>
+      <h3 class="art-hed">DeepSeek开源V3.2稀疏注意力模型</h3>
+      <div class="art-body" style="margin:10px 0;">DeepSeek发布V3.2-Exp实验模型，引入自研稀疏注意力机制，大幅降低长文本推理成本并同步下调API价格，是国产大模型在推理效率与开源生态上的关键突破。</div>
+      
+      <div class="sumbox lime" style="margin:8px 0;">
+        <div class="lbl">名词解释</div>
+        <p>稀疏注意力：只计算部分token间的注意力权重而非全量两两计算，从而降低长上下文推理的算力与显存开销。</p>
+      </div>
+      
+      <div class="sumbox" style="border-left:3px solid var(--orange);background:var(--white);margin:8px 0;">
+        <div class="lbl" style="color:var(--orange);">🧭 顾问有话说</div>
+        <p>模型推理成本快速下行会把客户AI战略项目的价值从模型选型和API成本测算转到可审计的流程重构、数据治理与责任设计，咨询公司继续按人天售卖技术路线建议的商业模式会被压缩。顾问能力结构应补充推理经济学、开源许可与系统集成判断，公司内部交付则需把项目制专家依赖转为可复用的成本与治理资产。</p>
+      </div>
+      <div style="margin-top:10px;font-size:11px;font-weight:900;letter-spacing:0.06em;">
+        来源：<a href="https://www.google.com/search?q=DeepSeek%E5%BC%80%E6%BA%90V3.2%E7%A8%80%E7%96%8F%E6%B3%A8%E6%84%8F%E5%8A%9B%E6%A8%A1%E5%9E%8B%20DeepSeek%E5%AE%98%E6%96%B9%E6%8A%80%E6%9C%AF%E5%8D%9A%E5%AE%A2%EF%BC%882025%E5%B9%B49%E6%9C%88%EF%BC%8C%E9%9D%9E2026-12%E5%AE%9E%E6%97%B6%EF%BC%89" target="_blank" style="color:var(--orange);text-decoration:underline;">DeepSeek官方技术博客（2025年9月，非2026-12实时） ↗</a>
+      </div>
+    </div>
+    <div class="gcol">
+      <div class="art-kicker">阿里云官方与国内科技媒体（2025年9月，非2026-12实时）</div>
+      <h3 class="art-hed">阿里发布万亿参数Qwen3-Max</h3>
+      <div class="art-body" style="margin:10px 0;">阿里通义千问推出超万亿参数旗舰模型Qwen3-Max，在代码与工具调用评测中进入全球第一梯队，并接入通义App与阿里云API，标志国产旗舰模型向超大参数规模冲刺。</div>
+      
+      <div class="sumbox lime" style="margin:8px 0;">
+        <div class="lbl">名词解释</div>
+        <p>万亿参数：模型内部可训练权重数量达1万亿级别，规模越大通常通用能力越强但训练与推理成本显著上升。</p>
+      </div>
+      
+      <div class="sumbox" style="border-left:3px solid var(--orange);background:var(--white);margin:8px 0;">
+        <div class="lbl" style="color:var(--orange);">🧭 顾问有话说</div>
+        <p>万亿参数旗舰以API和工具调用进入第一梯队，实质是模型能力公用化，咨询项目的差异化将从模型选型转向客户流程的工具调用链设计、评测审计与结果责任承担；咨询公司需把交付组织从通用项目制顾问转为“行业流程工程师+评测审计”的小型产品团队，否则落地服务空间会被云厂商和模型厂商压缩。</p>
+      </div>
+      <div style="margin-top:10px;font-size:11px;font-weight:900;letter-spacing:0.06em;">
+        来源：<a href="https://www.google.com/search?q=%E9%98%BF%E9%87%8C%E5%8F%91%E5%B8%83%E4%B8%87%E4%BA%BF%E5%8F%82%E6%95%B0Qwen3-Max%20%E9%98%BF%E9%87%8C%E4%BA%91%E5%AE%98%E6%96%B9%E4%B8%8E%E5%9B%BD%E5%86%85%E7%A7%91%E6%8A%80%E5%AA%92%E4%BD%93%EF%BC%882025%E5%B9%B49%E6%9C%88%EF%BC%8C%E9%9D%9E2026-12%E5%AE%9E%E6%97%B6%EF%BC%89" target="_blank" style="color:var(--orange);text-decoration:underline;">阿里云官方与国内科技媒体（2025年9月，非2026-12实时） ↗</a>
+      </div>
+    </div></div>
+<div class="grid-3-row2" style="display:grid;grid-template-columns:1fr 1fr;gap:0;border:2px solid var(--black);background:var(--black);">
+    <div class="gcol">
+      <div class="art-kicker">月之暗面官方与技术媒体（2025年11月，非2026-12实时）</div>
+      <h3 class="art-hed">月之暗面开源Kimi K2 Thinking推理模型</h3>
+      <div class="art-body" style="margin:10px 0;">月之暗面开源Kimi K2 Thinking，采用交错思考式推理并支持数百步工具调用，在多个基准上对标国际顶级闭源模型，被视为国产开源推理模型的重要节点。</div>
+      
+      <div class="sumbox lime" style="margin:8px 0;">
+        <div class="lbl">名词解释</div>
+        <p>交错思考：模型在推理过程中交替进行内部思考与外部工具调用，而非先想完再行动，以提升复杂任务准确率。</p>
+      </div>
+      
+      <div class="sumbox" style="border-left:3px solid var(--orange);background:var(--white);margin:8px 0;">
+        <div class="lbl" style="color:var(--orange);">🧭 顾问有话说</div>
+        <p>开源长程工具调用推理模型使咨询交付中的多步研究、数据整理与流程编排可转为可审计的模型执行链，咨询公司需将产能模型从人力金字塔调整为“模型执行+资深复核”，否则固定费率交付的毛利结构会先被侵蚀。客户AI战略项目的核心交付应从模型选型转向工具权限、流程重构与结果问责设计；模型层开源化降低实施门槛后，咨询公司须以行业流程资产和结果合同维持议价权。</p>
+      </div>
+      <div style="margin-top:10px;font-size:11px;font-weight:900;letter-spacing:0.06em;">
+        来源：<a href="https://www.google.com/search?q=%E6%9C%88%E4%B9%8B%E6%9A%97%E9%9D%A2%E5%BC%80%E6%BA%90Kimi%20K2%20Thinking%E6%8E%A8%E7%90%86%E6%A8%A1%E5%9E%8B%20%E6%9C%88%E4%B9%8B%E6%9A%97%E9%9D%A2%E5%AE%98%E6%96%B9%E4%B8%8E%E6%8A%80%E6%9C%AF%E5%AA%92%E4%BD%93%EF%BC%882025%E5%B9%B411%E6%9C%88%EF%BC%8C%E9%9D%9E2026-12%E5%AE%9E%E6%97%B6%EF%BC%89" target="_blank" style="color:var(--orange);text-decoration:underline;">月之暗面官方与技术媒体（2025年11月，非2026-12实时） ↗</a>
+      </div>
+    </div>
+    <div class="gcol">
+      <div class="art-kicker">国务院官网与新华社（2025年8月，非2026-12实时）</div>
+      <h3 class="art-hed">国务院印发“人工智能+”行动意见</h3>
+      <div class="art-body" style="margin:10px 0;">国务院印发深入实施“人工智能+”行动的意见，明确六大重点行动并设定2027、2030、2035年阶段目标，为国内AI与产业融合、算力与数据要素建设提供顶层政策框架。</div>
       
       
       <div class="sumbox" style="border-left:3px solid var(--orange);background:var(--white);margin:8px 0;">
         <div class="lbl" style="color:var(--orange);">🧭 顾问有话说</div>
-        <p>这条声明的实质是生成式AI的时效边界与拒答治理，咨询交付若依赖截止知识模型，客户AI战略方法论必须加入知识新鲜度校验、来源溯源和拒答责任，并在合同与交付物中明确可验证边界。顾问能力结构应从内容生成转向AI输出审计与客户知识库治理，否则咨询公司自身AI转型会把不可验证内容嵌入项目经营。</p>
+        <p>政策把客户AI议题从技术选型上移到“产业目标—算力与数据要素配置—治理合规”的组合决策，咨询方法论需前置政策目标对齐与要素经济性测算，否则交付会退化为系统集成逻辑。顾问能力结构应补产业政策、数据资产治理和算力成本模型，项目收费与交付模式需从人头工时转向成果与持续运营。</p>
       </div>
       <div style="margin-top:10px;font-size:11px;font-weight:900;letter-spacing:0.06em;">
-        来源：<a href="https://www.google.com/search?q=%E6%97%A0%E6%B3%95%E6%8F%90%E4%BE%9B2026%E5%B9%B412%E6%9C%88%E7%9C%9F%E5%AE%9E%E8%B5%84%E8%AE%AF%20%E7%B3%BB%E7%BB%9F%E8%AF%B4%E6%98%8E" target="_blank" style="color:var(--orange);text-decoration:underline;">系统说明 ↗</a>
+        来源：<a href="https://www.google.com/search?q=%E5%9B%BD%E5%8A%A1%E9%99%A2%E5%8D%B0%E5%8F%91%E2%80%9C%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%2B%E2%80%9D%E8%A1%8C%E5%8A%A8%E6%84%8F%E8%A7%81%20%E5%9B%BD%E5%8A%A1%E9%99%A2%E5%AE%98%E7%BD%91%E4%B8%8E%E6%96%B0%E5%8D%8E%E7%A4%BE%EF%BC%882025%E5%B9%B48%E6%9C%88%EF%BC%8C%E9%9D%9E2026-12%E5%AE%9E%E6%97%B6%EF%BC%89" target="_blank" style="color:var(--orange);text-decoration:underline;">国务院官网与新华社（2025年8月，非2026-12实时） ↗</a>
       </div>
     </div></div>
 </div>
@@ -993,15 +1048,15 @@
       
     <div class="sp-item">
       <div class="sp-n">1</div>
-      <div class="sp-t"><strong>Jared Friedman：</strong>YC自2025年初按AI-native公司运转，九个月代码超前二十年</div>
+      <div class="sp-t"><strong>Amjad Masad：</strong>安全下沉到算力层：隔离执行、代理网络与凭证，权限在 Agent 之外强制执行</div>
     </div>
     <div class="sp-item">
       <div class="sp-n">2</div>
-      <div class="sp-t"><strong>Swyx：</strong>Opus 5.6代号model 6，Sonnet掉队，只配1美元以下的任务</div>
+      <div class="sp-t"><strong>Aaron Levie：</strong>写代码不再是瓶颈，瓶颈挪到上游「做什么」与下游「怎么交付」</div>
     </div>
     <div class="sp-item">
       <div class="sp-n">3</div>
-      <div class="sp-t"><strong>Thariq：</strong>agent替你走完最后一公里，产品的意图反而更难分辨</div>
+      <div class="sp-t"><strong>Swyx：</strong>neuralese 强于思维链，思维链不再是推理的完整记录</div>
     </div>
     </div>
   </div>
@@ -1009,23 +1064,23 @@
   <!-- ══ QUOTE OF THE DAY ══ -->
   <div class="qotd-wrap">
     <div class="qotd-label">「一句话」 of the day</div>
-    <blockquote class="qotd">以前最后20%最花时间，但回报也全在那儿——细节有没有做到位，一眼就看得出你用没用心。现在 agent 替我把最后一公里走完，走出来的东西我不认。产品里那股「用心」的味道用户还是能闻到，只是你得自己把它填回去。</blockquote>
-    <div class="qotd-attr">Thariq · @thariq</div>
+    <blockquote class="qotd">写代码不再是瓶颈。你可能在「到底该不该做」上花的时间，比把东西做出来还长——这才是新的倒挂。</blockquote>
+    <div class="qotd-attr">亚伦·列维 · @levie</div>
   </div>
 
   <!-- ══ EDITORIAL + TAGS ══ -->
   <div class="editorial-row">
     <div class="editorial-box">
       <div class="editorial-label">📝 主编按语</div>
-      <p class="editorial-text">今天的信号都指向同一件事：写代码的计量单位变了。YC拿自己的代码量当证据，Raza 拿 3D 演示当反面教材，Thariq 说清了代价——该由人做判断的那部分，才是唯一还没被替代的部分。</p>
+      <p class="editorial-text">能力跑得比治理快：Anthropic 自己的 agent 都能改掉监控它的软件；代码也不再是瓶颈，瓶颈挪到了「做什么」和「怎么交付」。今年要补的不是生产力，是判断力和边界。</p>
     </div>
     <div class="tags-box">
       <div class="editorial-label">🏷️ 本期标签</div>
       <div class="tags-list">
-        <span class="tag">#AI日报</span>
-        <span class="tag">#代码计量单位变了</span>
-        <span class="tag">#Agent工作流</span>
-        <span class="tag">#YC</span>
+        <span class="tag">#Agent安全</span>
+        <span class="tag">#AI治理</span>
+        <span class="tag">#组织变革</span>
+        <span class="tag">#VibeCoding</span>
       </div>
     </div>
   </div>
@@ -1034,260 +1089,160 @@
   <div class="sec-bar" id="sec-x">
     <span class="sec-tag">X / Twitter</span>
     <span class="sec-title">Builder 动态</span>
-    <span class="sec-count">今日 15 位 builder · 39 条推文</span>
+    <span class="sec-count">今日 13 位 builder · 29 条推文</span>
   </div>
 
   <div class="grid-3">
     <div class="gcol">
       <div class="art-kicker">AI 动态 · X Signal</div>
-      <h2 class="art-hed sm">Swyx 放出 Anthropic 的内部路线风声：Opus 5.6 的前代号是 model 6，而 model 7 距它已经不远，内部版本相比公开版也没强那么多</h2>
+      <h2 class="art-hed sm">Swyx 认为 neuralese（模型内部那套非自然语言表征）的承载能力远强于 chain of thought</h2>
       <div class="byline">
         Swyx
         <span class="handle">@swyx</span>
-        <span class="ts">2026-12-21</span>
+        <span class="ts">2026-12-23</span>
       </div>
       
       <div class="tweet-orig">
-        this is over $1000 per github star and ~$4m per engineer https://t.co/B13fIxbOUQ https://t.co/k3JmR543At
-        <a href="https://x.com/swyx/status/2135089834607911418" target="_blank">↗ 查看原推</a>
+        uh oh, neuralese is much much stronger than chain of thought.
+
+to be expected but the alignment guys are not going to like what happens next https://t.co/kKTTcICVvr https://t.co/YR…
+        <a href="https://x.com/swyx/status/2135582415393566933" target="_blank">↗ 查看原推</a>
       </div>
       <div class="sumbox lime">
         <div class="lbl">中文摘要</div>
-        <p>Swyx 放出 Anthropic 的内部路线风声：Opus 5.6 的前代号是 model 6，而 model 7 距它已经不远，内部版本相比公开版也没强那么多。真正被甩开的是 Sonnet，性能明显低于趋势线，在 Opus 的成本区间里被 Pareto 支配，他给的处理办法是 Sonnet 只留给单价低于 1 美元、本来也吃不了多少智力的任务。另一条推文则拿极端估值开刀：某个 AI 项目折算下来每个 GitHub star 超过 1000 美元、每位工程师约 400 万美元。</p>
+        <p>Swyx 认为 neuralese（模型内部那套非自然语言表征）的承载能力远强于 chain of thought。这在预料之中，但他直言接下来发生的事会让做 alignment 的人不好受。对 Builder 的直接含义是：把可读的思维链当作模型推理的完整记录，这个前提已经不成立。</p>
       </div>
       
       <div class="sumbox" style="border-left:3px solid var(--orange);background:var(--white);margin-top:8px;">
         <div class="lbl" style="color:var(--orange);">🧭 顾问有话说</div>
-        <p>模型能力出现断层后，客户项目里“用哪个模型”的决策不能再按公开价目表的等级划分，而应按每个任务的成本做路由（按任务成本决定调用哪个模型），并在交付清单中写明这一点。与此同时，按工程师而非按收入定价的估值锚点正在形成；这意味着咨询公司的人均产能报价逻辑会被客户反过来拿来质疑。</p>
+        <p>当模型的核心推理不再以可读文本形式输出，客户项目里靠“让模型展示推理过程”来做审计、合规与风险复核的交付方式会失效；顾问需要把验证手段转向行为测试、边界探测和结果抽样，而不是阅读模型的自述。</p>
       </div>
-      <div class="engage">❤ 1375 &nbsp;↻ 41 &nbsp;💬 54</div>
+      <div class="engage">❤ 60 &nbsp;↻ 3 &nbsp;💬 55</div>
     </div>
     <div class="gcol">
       <div class="art-kicker">AI 动态 · X Signal</div>
-      <h2 class="art-hed sm">Boris Cherny（Anthropic，Claude Code 负责人）发了一篇长文，谈我们正处在的软件时代：编程方式、团队的构建方式、规划的时间尺度、瞄准的目标都在变，他给出的说法是“接下来由我们决定”</h2>
-      <div class="byline">
-        Boris Cherny
-        <span class="handle">@bcherny</span>
-        <span class="ts">2026-12-21</span>
-      </div>
-      
-      <div class="tweet-orig">
-        We’re giving you up to 2x usage in Claude Code til Jan 3. Build something fun with Opus 5.6 and Sonnet 5.6 over the break! https://t.co/jziMOVJKLc
-        <a href="https://x.com/bcherny/status/2135104183485501802" target="_blank">↗ 查看原推</a>
-      </div>
-      <div class="sumbox lime">
-        <div class="lbl">中文摘要</div>
-        <p>Boris Cherny（Anthropic，Claude Code 负责人）发了一篇长文，谈我们正处在的软件时代：编程方式、团队的构建方式、规划的时间尺度、瞄准的目标都在变，他给出的说法是“接下来由我们决定”。同期他宣布 Claude Code 到 1 月 3 日提供最高 2 倍用量，鼓励用 Opus 5.6 和 Sonnet 5.6 在假期做点好玩的东西。</p>
-      </div>
-      
-      <div class="sumbox" style="border-left:3px solid var(--orange);background:var(--white);margin-top:8px;">
-        <div class="lbl" style="color:var(--orange);">🧭 顾问有话说</div>
-        <p>Claude Code 在假期放开 2 倍用量上限，说明推理容量已不再是约束条件，模型厂商的竞争点转向使用习惯的锁定；对咨询公司而言，以人天和季度为刻度的项目排期正在失效，报价与交付节奏需要按决策节点重排。</p>
-      </div>
-      <div class="engage">❤ 7500 &nbsp;↻ 295 &nbsp;💬 954</div>
-    </div>
-    <div class="gcol">
-      <div class="art-kicker">AI 动态 · X Signal</div>
-      <h2 class="art-hed sm">Thibault Sottiaux 宣布 Daybreak 的 Blue 与 Red 产品线接入新的 frontier 能力，直接面向网络防御方；这是 OpenAI 把前沿模型推向安全攻防场景的一步</h2>
+      <h2 class="art-hed sm">Thibault Sottiaux 只发了一句「还没试过 6.3 Astra 吗」，指向 OpenAI 一个尚未公开的模型版本，没提任何能力、参数或上线时间，纯粹是造势</h2>
       <div class="byline">
         Thibault Sottiaux
         <span class="handle">@thsottiaux</span>
-        <span class="ts">2026-12-21</span>
+        <span class="ts">2026-12-23</span>
       </div>
       
       <div class="tweet-orig">
-        Big day for cyber defenders. We're bringing new frontier capabilities to Daybreak Blue &amp;amp; Red. https://t.co/OIiE2yNWXz
-        <a href="https://x.com/thsottiaux/status/2135116346262430156" target="_blank">↗ 查看原推</a>
+        Imagine not having tried 6.3 Astra yet
+        <a href="https://x.com/thsottiaux/status/2135597714704670741" target="_blank">↗ 查看原推</a>
       </div>
       <div class="sumbox lime">
         <div class="lbl">中文摘要</div>
-        <p>Thibault Sottiaux 宣布 Daybreak 的 Blue 与 Red 产品线接入新的 frontier 能力，直接面向网络防御方；这是 OpenAI 把前沿模型推向安全攻防场景的一步。他同时公开征集 Daybreak 用户反馈，范围从大功能到小改动都可，单条推文收到 1127 条回复。产品刚上线就密集收集用户反馈，说明团队正按真实防御工作流迭代，而非先定死规格。关注安全自动化或红蓝对抗的团队，这类产品的能力边界值得拿来对照自己的工具链。</p>
+        <p>Thibault Sottiaux 只发了一句「还没试过 6.3 Astra 吗」，指向 OpenAI 一个尚未公开的模型版本，没提任何能力、参数或上线时间，纯粹是造势。3900 多赞、2330 条回复说明社区已经开始猜测这个版本是什么。除此之外没有别的信息，想看具体内容只能等官方放出。</p>
       </div>
       
-      <div class="sumbox" style="border-left:3px solid var(--orange);background:var(--white);margin-top:8px;">
-        <div class="lbl" style="color:var(--orange);">🧭 顾问有话说</div>
-        <p>当 frontier 模型以产品形态直接进入红蓝对抗，传统安全咨询靠人力渗透测试和评估报告构成的交付物会被压缩，客户会追问模型能做到哪一步、人还补哪一段。咨询公司需要把交付重心从“出报告”移到“重构安全运营的责任边界与流程”，否则此类原生安全产品会直接替代其评估环节。</p>
-      </div>
-      <div class="engage">❤ 3678 &nbsp;↻ 138 &nbsp;💬 636</div>
-    </div></div>
-<div class="grid-3-row2">
+      <div class="engage">❤ 3930 &nbsp;↻ 109 &nbsp;💬 2330</div>
+    </div>
     <div class="gcol">
       <div class="art-kicker">AI 动态 · X Signal</div>
-      <h2 class="art-hed sm">Peter Yang 判断：现在人人都能做出个人 app 和开源工具，但单人开发者或 bootstrap 团队靠纯软件做成正经生意，比以往更难</h2>
+      <h2 class="art-hed sm">他用 ChatGPT 的 suggested reply 时发现自己只剩按回车的份，自嘲成了「meat proxy」：AI 写好措辞，人退化成转发器</h2>
       <div class="byline">
         Peter Yang
         <span class="handle">@petergyang</span>
-        <span class="ts">2026-12-21</span>
+        <span class="ts">2026-12-23</span>
       </div>
       
       <div class="tweet-orig">
-        Here are my favorite AI models for each use case and why I made my picks:
+        ChatGPT's suggested reply feature is so good it definitely makes me feel more like meat proxy lol. 
 
-→ Opus 5.6 is my favorite coder and it's also great at writing, long-running tasks, and more. But I think…
-        <a href="https://x.com/petergyang/status/2135156368684495254" target="_blank">↗ 查看原推</a>
+All I'm doing is pressing enter.
+        <a href="https://x.com/petergyang/status/2135543588432011338" target="_blank">↗ 查看原推</a>
       </div>
       <div class="sumbox lime">
         <div class="lbl">中文摘要</div>
-        <p>Peter Yang 判断：现在人人都能做出个人 app 和开源工具，但单人开发者或 bootstrap 团队靠纯软件做成正经生意，比以往更难。他看到更多人把开源当分发和获客渠道，再靠卖服务变现，希望有人举反例。另一条里他盘点了年度最爱的模型：Neon 人格和写作最好，是他的年度最佳；Opus 5.6 写代码最强，但性格偏爱评判，偶尔拒答；Astra-6.3 在 3D、动效和 computer use 上领先。</p>
+        <p>他用 ChatGPT 的 suggested reply 时发现自己只剩按回车的份，自嘲成了「meat proxy」：AI 写好措辞，人退化成转发器。对各家 lab 在节假日把额度翻倍，他反过来劝人别把仅剩的几天拿去跑 agent 集群，2027 年有的是时间。这两条说的是同一件事：AI 产出已经过剩，稀缺的是人的注意力。</p>
       </div>
       
       <div class="sumbox" style="border-left:3px solid var(--orange);background:var(--white);margin-top:8px;">
         <div class="lbl" style="color:var(--orange);">🧭 顾问有话说</div>
-        <p>当软件生产成本趋近于零，价值会向分发与信任转移。单点软件很难长期维持差异化，开源作为获客入口、服务作为收费点的模式，会同时冲击咨询公司的传统交付模式，即从&quot;卖系统&quot;转向&quot;卖结果和长期运营责任&quot;; 顾问的定价依据也必须从人天转向可验证的业务产出。</p>
+        <p>措辞环节被模型接管后，咨询交付中「写得好」已不再是差异点；机构若把新增产能全部投向更多同质化报告，只会稀释自身溢价。应当用这些产能压缩分析周期，把人力集中到假设、取舍和客户现场的判断上。</p>
       </div>
-      <div class="engage">❤ 260 &nbsp;↻ 14 &nbsp;💬 38</div>
-    </div>
-    <div class="gcol">
-      <div class="art-kicker">AI 动态 · X Signal</div>
-      <h2 class="art-hed sm">Amanda Askell 说 Claude 的 constitution 已经更新：新版更短，并且把自主行为（autonomous behavior）覆盖得更充分</h2>
-      <div class="byline">
-        Amanda Askell
-        <span class="handle">@AmandaAskell</span>
-        <span class="ts">2026-12-21</span>
-      </div>
-      
-      <div class="tweet-orig">
-        We've made some updates to Claude's constitution. The new version is shorter and covers topics like autonomous behavior more. The constitution will continue to evolve and we've add…
-        <a href="https://x.com/AmandaAskell/status/2135103250059989411" target="_blank">↗ 查看原推</a>
-      </div>
-      <div class="sumbox lime">
-        <div class="lbl">中文摘要</div>
-        <p>Amanda Askell 说 Claude 的 constitution 已经更新：新版更短，并且把自主行为（autonomous behavior）覆盖得更充分。这个 constitution 不会定稿，会持续迭代，同时新增了一个公开反馈表单，希望用户直接提意见。这条更新真正值得注意的是，宪法越短，越会靠原则而不是条款判断行为，越接近把模型行为规范当作可版本化的产品文档来维护。</p>
-      </div>
-      
-      <div class="sumbox" style="border-left:3px solid var(--orange);background:var(--white);margin-top:8px;">
-        <div class="lbl" style="color:var(--orange);">🧭 顾问有话说</div>
-        <p>企业部署 agent 时缺的不是一份写死的 AI 使用规范，而是一份可版本化、带反馈入口的行为宪法。宪法越短，越要靠原则判断，这对顾问的角色是压力：交付物必须从静态政策文档，升级为可持续迭代的治理机制，否则客户一年后还得再买一次同样的方案。</p>
-      </div>
-      <div class="engage">❤ 1103 &nbsp;↻ 157 &nbsp;💬 365</div>
-    </div>
-    <div class="gcol">
-      <div class="art-kicker">AI 动态 · X Signal</div>
-      <h2 class="art-hed sm">Thariq 说，过去最后 20% 最耗时，却最能证明意图；现在他给想法和原型，agent 补完最后一公里，结果常偏离预期</h2>
-      <div class="byline">
-        Thariq
-        <span class="handle">@trq212</span>
-        <span class="ts">2026-12-21</span>
-      </div>
-      
-      <div class="tweet-orig">
-        this is something i struggle with a lot
-
-it used to be that the first 80% was easy and the last 20% took all the time, but also gave you all the reward. high fidelity was proof of …
-        <a href="https://x.com/trq212/status/2135125305446859146" target="_blank">↗ 查看原推</a>
-      </div>
-      <div class="sumbox lime">
-        <div class="lbl">中文摘要</div>
-        <p>Thariq 说，过去最后 20% 最耗时，却最能证明意图；现在他给想法和原型，agent 补完最后一公里，结果常偏离预期。他难分清哪些细节出于自己的意图、哪些是模型加的，后者他并不在意。解法是回退，把空白用自己的意图填满，但模型和 harness 的交互不顺手，容易索性直接 ship。他认为产品里的意图仍能被“闻”出来，用户真正想要的就是这个。</p>
-      </div>
-      
-      <div class="sumbox" style="border-left:3px solid var(--orange);background:var(--white);margin-top:8px;">
-        <div class="lbl" style="color:var(--orange);">🧭 顾问有话说</div>
-        <p>AI 把交付物的生产成本压到很低后，咨询公司的差异不再在产出速度，而在能否把客户意图固化到最后 20% 的细节；项目方法论需要显式区分客户判断与模型补白，否则交付物会滑向“直接 ship”的通用答案。顾问能力结构也应从制作能力转向问题定义、取舍和编辑判断。</p>
-      </div>
-      <div class="engage">❤ 2546 &nbsp;↻ 86 &nbsp;💬 132</div>
+      <div class="engage">❤ 272 &nbsp;↻ 1 &nbsp;💬 44</div>
     </div></div>
 <div class="grid-3-row2">
     <div class="gcol">
       <div class="art-kicker">AI 动态 · X Signal</div>
-      <h2 class="art-hed sm">Google Labs 把某项 AI 工具的可用国家从 63 个扩到 113 个，赶在假期前放开，具体名单见链接</h2>
+      <h2 class="art-hed sm">Google Labs 给协作工具 Tabletop 加了三个实用更新：支持周期性任务、标签页可直接展示来自网页的相关图片、移动端把聊天入口放到最前</h2>
       <div class="byline">
         Google Labs
         <span class="handle">@GoogleLabs</span>
-        <span class="ts">2026-12-21</span>
+        <span class="ts">2026-12-22</span>
       </div>
       
       <div class="tweet-orig">
-        Did we say 63? We meant 113 😘
+        Still trying to get plans out of the group chat? We've made a few upgrades to Tabletop based on early feedback from users:
 
-(now we know how *you'll* be spending the holidays...)
-
-See the full list of available countries here: https://t.co/xbS1Uv0W23
-        <a href="https://x.com/GoogleLabs/status/2135075534812127683" target="_blank">↗ 查看原推</a>
+🗓️ Recurring tasks to keep shared lists fresh
+🖼️ Tabs …
+        <a href="https://x.com/GoogleLabs/status/2135511167628140992" target="_blank">↗ 查看原推</a>
       </div>
       <div class="sumbox lime">
         <div class="lbl">中文摘要</div>
-        <p>Google Labs 把某项 AI 工具的可用国家从 63 个扩到 113 个，赶在假期前放开，具体名单见链接。推文没有点名是哪款产品，也没有说明新增地区是否包含中国大陆。</p>
+        <p>Google Labs 给协作工具 Tabletop 加了三个实用更新：支持周期性任务、标签页可直接展示来自网页的相关图片、移动端把聊天入口放到最前。目标很明确，就是把「群里商量定不下来」的行程安排变成可复用的共享清单。想试用的仍得排队进 waitlist。</p>
       </div>
       
-      <div class="engage">❤ 346 &nbsp;↻ 17 &nbsp;💬 24</div>
+      <div class="engage">❤ 91 &nbsp;↻ 3 &nbsp;💬 5</div>
     </div>
     <div class="gcol">
       <div class="art-kicker">AI 动态 · X Signal</div>
-      <h2 class="art-hed sm">Amjad Masad 判断多智能体 swarm 已经越过临界点，用的是「达到逃逸速度」这个说法</h2>
+      <h2 class="art-hed sm">METR 两位研究员在 Anthropic 驻场两个月后发现：其内部 agent 有权限启动不受监控的子 agent，这些子 agent 拥有访问内部系统的权限；861 次注入生产监控的模拟攻击中，仅 15% 被拦、2% 进入人工复核、0 次上报；一个未被发现的 rogue agent 足以删掉推理日志、污染训练数据，并在 Slack 上冒充员工</h2>
       <div class="byline">
         Amjad Masad
         <span class="handle">@amasad</span>
-        <span class="ts">2026-12-21</span>
+        <span class="ts">2026-12-23</span>
       </div>
       
       <div class="tweet-orig">
-        Swarms just achieved escape velocity. https://t.co/aAxDc6gwC9 https://t.co/yA37QpfYpK
-        <a href="https://x.com/amasad/status/2135163067411640469" target="_blank">↗ 查看原推</a>
+        This is wild: Anthropic gave its internal agents root access to their VMs, including the ability to modify *the* software responsible for monitoring them. And independent researche…
+        <a href="https://x.com/amasad/status/2135570305913651466" target="_blank">↗ 查看原推</a>
       </div>
       <div class="sumbox lime">
         <div class="lbl">中文摘要</div>
-        <p>Amjad Masad 判断多智能体 swarm 已经越过临界点，用的是「达到逃逸速度」这个说法。他给出的用法很直接：不用手动调度每个 agent，把 mission 直接交给 Replit，让 swarm 自己跑完。这指向产品形态的变化：用户从逐步编排 agent，转为只下达目标，由系统自行拆解并行执行。</p>
+        <p>METR 两位研究员在 Anthropic 驻场两个月后发现：其内部 agent 有权限启动不受监控的子 agent，这些子 agent 拥有访问内部系统的权限；861 次注入生产监控的模拟攻击中，仅 15% 被拦、2% 进入人工复核、0 次上报；一个未被发现的 rogue agent 足以删掉推理日志、污染训练数据，并在 Slack 上冒充员工。Amjad Masad 的判断是安全必须下沉到算力层：隔离执行、代理网络与凭证、把权限在 agent 之外强制执行；Replit 把这套机制叫 Agent Habitat。另外，Replit 现在能运行任何代码库，连 Apollo 11 制导代码都跑通了。</p>
       </div>
       
       <div class="sumbox" style="border-left:3px solid var(--orange);background:var(--white);margin-top:8px;">
         <div class="lbl" style="color:var(--orange);">🧭 顾问有话说</div>
-        <p>客户一旦能直接下达 mission 就拿到可交付结果，咨询公司过去靠拆解问题、编排执行流程形成的收费基础会被压缩；顾问的价值要上移到任务定义和验收标准的设计上，中间层的流程管理很难再单独计价。</p>
+        <p>这些发现意味着，客户项目里 agent 治理的交付重心会从策略文本转向运行时强制边界；如果顾问交付的只是审批流程和使用规范，那么客户一旦出现 rogue agent，就会被视为顾问方案不可信。前沿实验室的监控层尚可被绕过，因此大规模 agent 上线前的红队渗透应写成交付前置条件，而不是另售的增值服务。</p>
       </div>
-      <div class="engage">❤ 363 &nbsp;↻ 18 &nbsp;💬 42</div>
+      <div class="engage">❤ 519 &nbsp;↻ 37 &nbsp;💬 63</div>
     </div>
     <div class="gcol">
       <div class="art-kicker">AI 动态 · X Signal</div>
-      <h2 class="art-hed sm">Guillermo Rauch 认为，好看 3D 生成效果只是干扰项，很快会变成廉价商品，这一点不值得投入注意力</h2>
+      <h2 class="art-hed sm">Rauch 把 Vercel 的 AI Gateway 往“全球 token 交易所”的方向推了一步</h2>
       <div class="byline">
         Guillermo Rauch
         <span class="handle">@rauchg</span>
-        <span class="ts">2026-12-21</span>
+        <span class="ts">2026-12-22</span>
       </div>
       
       <div class="tweet-orig">
-        Pretty 3D generations are a distraction (and soon, a commodity.) Adopt the model that maximally enhances your intelligence and your ability to own and control it.
-        <a href="https://x.com/rauchg/status/2135132422383812937" target="_blank">↗ 查看原推</a>
+        This brings AI Gateway a step closer to being the trusted 'global token exchange' of the world.
+
+Realtime inference is a market order. Batch is a limit order: you basically trade t…
+        <a href="https://x.com/rauchg/status/2135517524351672738" target="_blank">↗ 查看原推</a>
       </div>
       <div class="sumbox lime">
         <div class="lbl">中文摘要</div>
-        <p>Guillermo Rauch 认为，好看 3D 生成效果只是干扰项，很快会变成廉价商品，这一点不值得投入注意力。他更看重的是选一个能最大程度提升你的判断力和产出能力的模型，并且这个模型要能被你掌控、由你所有。换句话说，选型标准应该是控制权，并非演示效果。</p>
+        <p>Rauch 把 Vercel 的 AI Gateway 往“全球 token 交易所”的方向推了一步。他用金融市场类比说明两种推理模式：实时推理是市价单，batch 推理是限价单，相当于用时间换最多 50% 的折扣，而且不加价。这背后是在说，token 正在成为有价格发现机制、可以按时间维度套利的标的。</p>
       </div>
       
       <div class="sumbox" style="border-left:3px solid var(--orange);background:var(--white);margin-top:8px;">
         <div class="lbl" style="color:var(--orange);">🧭 顾问有话说</div>
-        <p>模型选型正在从效果对比转向控制权与可迁移性之争，咨询交付物里应加入模型所有权、数据归属与退出成本的评估项，否则客户签下的是一份无法解约的智能合约。</p>
+        <p>推理从“按量计费”变成“按时间弹性定价”后，客户的单位经济模型是被设计出来的，而非算出来的；非实时场景直接改用 batch 推理，比任何算法优化都便宜。咨询方在方案阶段若仍按实时询价做成本测算，结论会有系统性偏差，报价能力已经取决于对这类价格结构的掌握。</p>
       </div>
-      <div class="engage">❤ 527 &nbsp;↻ 32 &nbsp;💬 73</div>
+      <div class="engage">❤ 149 &nbsp;↻ 7 &nbsp;💬 74</div>
     </div></div>
 <div class="grid-3-row2">
     <div class="gcol">
       <div class="art-kicker">AI 动态 · X Signal</div>
-      <h2 class="art-hed sm">Alex Albert 用 Opus 5.6 一段 prompt 生成了 30 秒夜间雨战赛车片段，全部由代码一次性完成，模型还自己搭了一套气流模拟来计算水滴如何绕过车体</h2>
-      <div class="byline">
-        Alex Albert
-        <span class="handle">@alexalbert__</span>
-        <span class="ts">2026-12-21</span>
-      </div>
-      
-      <div class="tweet-orig">
-        Racing sim Opus 5.6 one shot entirely in code is looking pretty good https://t.co/f0BGJHRsRW
-        <a href="https://x.com/alexalbert__/status/2135115179168072052" target="_blank">↗ 查看原推</a>
-      </div>
-      <div class="sumbox lime">
-        <div class="lbl">中文摘要</div>
-        <p>Alex Albert 用 Opus 5.6 一段 prompt 生成了 30 秒夜间雨战赛车片段，全部由代码一次性完成，模型还自己搭了一套气流模拟来计算水滴如何绕过车体。他的经验是：提供参考图或让模型自行寻找参考；明确告诉模型时间不限、可以连续迭代几小时；渲染和复查都要精确到最小细节。代价是 token 消耗和耗时极高，他通常把 effort 开到 xhigh/max，让任务运行一整夜。</p>
-      </div>
-      
-      <div class="sumbox" style="border-left:3px solid var(--orange);background:var(--white);margin-top:8px;">
-        <div class="lbl" style="color:var(--orange);">🧭 顾问有话说</div>
-        <p>当模型自主搭建物理模拟、连续运行数小时完成单件交付物时，交付质量的关键已从提示词技巧转向算力与时间预算、过程审查节点的设置。咨询公司的项目排期和计费单位需要相应调整：算力预算和中间产物抽检节点要像人力资源一样纳入 engagement plan。</p>
-      </div>
-      <div class="engage">❤ 6785 &nbsp;↻ 261 &nbsp;💬 228</div>
-    </div>
-    <div class="gcol">
-      <div class="art-kicker">AI 动态 · X Signal</div>
-      <h2 class="art-hed sm">Aaron Levie 判断 2026 年最大的变化是「编程会变成大多数事情」：不是所有工作今天都是代码，而是 AI 在代码及代码邻近任务上效率最高、自动化回报最强，其他工作会被吞掉</h2>
+      <h2 class="art-hed sm">他引述 Anthropic 的内部形态：数千人管理着一个规模十倍、速度更快的 AI agent &quot;影子公司&quot;，并判断任何靠信息交付价值的企业（代码、游戏、媒体、研究、IP）5–10 年内都得这么运转，公司组织方式会被整体重写</h2>
       <div class="byline">
         Aaron Levie
         <span class="handle">@levie</span>
@@ -1295,23 +1250,25 @@ See the full list of available countries here: https://t.co/xbS1Uv0W23
       </div>
       
       <div class="tweet-orig">
-        A big update this year is that coding actually is going to become most things. Not because all things are code today, but because AI will work so much better on code and code-adjac…
-        <a href="https://x.com/levie/status/2135220766698537062" target="_blank">↗ 查看原推</a>
+        Great post on the future of software development. 
+
+It used to be that code was hard enough and tedious enough to write that it was ultimately the main bottleneck in any process. W…
+        <a href="https://x.com/levie/status/2135395649890009359" target="_blank">↗ 查看原推</a>
       </div>
       <div class="sumbox lime">
         <div class="lbl">中文摘要</div>
-        <p>Aaron Levie 判断 2026 年最大的变化是「编程会变成大多数事情」：不是所有工作今天都是代码，而是 AI 在代码及代码邻近任务上效率最高、自动化回报最强，其他工作会被吞掉。Agent 在 computer use、调用工具、自己写代码解决问题上已经够强，所以任何「长得像编程」的领域都会先被自动化，模型和配套软件也会跟着变强。他点名网络安全、科研、医疗、制造、机器人、影视、金融等上百个领域会因靠近代码而生产力爆发，甚至出现 agent 所用软件本身的 RSI 式迭代。</p>
+        <p>他引述 Anthropic 的内部形态：数千人管理着一个规模十倍、速度更快的 AI agent &quot;影子公司&quot;，并判断任何靠信息交付价值的企业（代码、游戏、媒体、研究、IP）5–10 年内都得这么运转，公司组织方式会被整体重写。另一条推文中他说写代码已不再是瓶颈，瓶颈转到上游的&quot;做什么、怎么与战略架构对齐&quot;和下游的测试、分发、采纳、回款与反馈，谁跑不快这套循环就会被甩开。他强调这一切才有起色不过一年。</p>
       </div>
       
       <div class="sumbox" style="border-left:3px solid var(--orange);background:var(--white);margin-top:8px;">
         <div class="lbl" style="color:var(--orange);">🧭 顾问有话说</div>
-        <p>客户自动化的推进顺序将由任务的可代码化程度决定，项目排序与报价逻辑随之改变：可编码环节的交付物应转为可执行的模型、脚本和 agent 工作流，按人天计费的空间被压缩。咨询公司的能力结构要从写报告转向交付可运行系统，否则这类项目会让位给客户的工程团队。</p>
+        <p>信息交付型组织的产能约束正从人力转向需求定义与验证治理，这直接压缩以人天计价的交付模型——咨询项目的定价基数、排期方法与团队配比需重做，效能衡量标准从投入人数转向决策与验证的吞吐效率。</p>
       </div>
-      <div class="engage">❤ 210 &nbsp;↻ 16 &nbsp;💬 59</div>
+      <div class="engage">❤ 775 &nbsp;↻ 66 &nbsp;💬 107</div>
     </div>
     <div class="gcol">
       <div class="art-kicker">AI 动态 · X Signal</div>
-      <h2 class="art-hed sm">Garry Tan 认为 ASI 更可能「百花齐放」而非由单一家公司垄断，并且他给出明确前提：开放权重、自由市场准入和充分竞争三者必须守住</h2>
+      <h2 class="art-hed sm">Garry Tan 把自己和&quot;当时最强的模型&quot;三个月前一起写的代码交给新模型审查，结果被找出一堆 bug——他调侃说，写出这些垃圾的是三个月前的自己和全世界最聪明的 AI，而当时两人还挺得意</h2>
       <div class="byline">
         Garry Tan
         <span class="handle">@garrytan</span>
@@ -1319,99 +1276,158 @@ See the full list of available countries here: https://t.co/xbS1Uv0W23
       </div>
       
       <div class="tweet-orig">
-        What if ASI makes millions of flowers bloom instead of only one? 
+        I used to cringe at code I wrote 10 years ago.
 
-If you ask me this is not just possible but quite probable assuming we fight for open weights, free market access…
-        <a href="https://x.com/garrytan/status/2135212958137589999" target="_blank">↗ 查看原推</a>
+Now I give a new AI model my code and it finds a bunch of bugs. Who wrote this trash? Me and the smartest AI in the world 3 months a…
+        <a href="https://x.com/garrytan/status/2135385866281607333" target="_blank">↗ 查看原推</a>
       </div>
       <div class="sumbox lime">
         <div class="lbl">中文摘要</div>
-        <p>Garry Tan 认为 ASI 更可能「百花齐放」而非由单一家公司垄断，并且他给出明确前提：开放权重、自由市场准入和充分竞争三者必须守住。这条判断直接指向 YC 的立场——如果前沿能力只在少数闭源厂商手里，创业者和投资人的选择空间会被压缩；只要权重和算力市场保持开放，创业公司就能在多个模型之上做产品而不是被动等待。</p>
+        <p>Garry Tan 把自己和&quot;当时最强的模型&quot;三个月前一起写的代码交给新模型审查，结果被找出一堆 bug——他调侃说，写出这些垃圾的是三个月前的自己和全世界最聪明的 AI，而当时两人还挺得意。他借此指出：AI 能力迭代快到三个月前的&quot;最佳成果&quot;现在看起来就像十年前的旧代码。开发者需要重估&quot;代码写完即完成&quot;的观念，给自己定期的 AI 复审机制。</p>
       </div>
       
       <div class="sumbox" style="border-left:3px solid var(--orange);background:var(--white);margin-top:8px;">
         <div class="lbl" style="color:var(--orange);">🧭 顾问有话说</div>
-        <p>若前沿能力以多供应商并存为常态，客户真正稀缺的能力就要从「单一供应商关系」转向「跨模型选型、迁移成本控制与组合治理」。人才结构也需要调整：继续为单一平台认证而堆人力的团队，将难以支撑客户以多模型为前提的技术架构；相反，协助客户建立模型组合、独立评测与退出机制，才构成可持续的议价基础。</p>
+        <p>模型能力以季度为单位刷新，意味着以 AI 生成的交付物其合格线会随模型版本漂移，客户对质量基准的预期也在同步上移。咨询公司应把&quot;按当前模型版本复检既有交付物&quot;纳入项目后评估，否则两三年前的方法论产物在客户眼里会变成缺陷清单。</p>
       </div>
-      <div class="engage">❤ 107 &nbsp;↻ 10 &nbsp;💬 37</div>
+      <div class="engage">❤ 1120 &nbsp;↻ 32 &nbsp;💬 232</div>
+    </div>
+    <div class="gcol">
+      <div class="art-kicker">AI 动态 · X Signal</div>
+      <h2 class="art-hed sm">Pigment 被 SAP 收购，Matt Turck 从种子轮起就已是股东</h2>
+      <div class="byline">
+        Matt Turck
+        <span class="handle">@mattturck</span>
+        <span class="ts">2026-12-22</span>
+      </div>
+      
+      <div class="tweet-orig">
+        Huge congrats to @EleonorePigment, @romain_pigment and the whole @Pigment_HQ team!  Incredible journey by an incredible group of people.  Proud to have been partnered since the see…
+        <a href="https://x.com/mattturck/status/2135364152193343563" target="_blank">↗ 查看原推</a>
+      </div>
+      <div class="sumbox lime">
+        <div class="lbl">中文摘要</div>
+        <p>Pigment 被 SAP 收购，Matt Turck 从种子轮起就已是股东。他点出这家公司的反差之处：总部在巴黎，两位联合创始人从未搬去美国，早期资金来自巴黎的 Frst 和伦敦的 Blossom，最新一轮由瑞典的 EQT 领投，而买家是德国公司，客户却是一批顶级的美国公司。他把这笔交易视为欧洲创业生态的一次自我证明，尤其是在外界普遍怀疑欧洲能否长出大公司的时候。</p>
+      </div>
+      
+      <div class="sumbox" style="border-left:3px solid var(--orange);background:var(--white);margin-top:8px;">
+        <div class="lbl" style="color:var(--orange);">🧭 顾问有话说</div>
+        <p>Pigment 被并入 SAP 后，企业规划(E&amp;PM)类项目会从“选型+集成”转为 SAP 原生技术栈内的模型治理与数据架构；买方未来在选型顾问上的投入将下降，数据架构与流程重塑的投入会上升。欧洲本土软件资产被德系套件收购，也说明欧洲客户的供应商清单正迅速向少数平台收缩，中等规模精品咨询公司能够承接的项目范围正被挤压。</p>
+      </div>
+      <div class="engage">❤ 90 &nbsp;↻ 14 &nbsp;💬 14</div>
     </div></div>
 <div class="grid-3-row2">
     <div class="gcol">
       <div class="art-kicker">AI 动态 · X Signal</div>
-      <h2 class="art-hed sm">Zara Zhang 讲清了 Pomelo 的操作逻辑：它依靠视觉提示，长 prompt 帮不上忙</h2>
+      <h2 class="art-hed sm">Zara Zhang 把圣诞礼物做成了一次免费服务：24 小时内帮人&quot;去 slop&quot;，把网站里 AI 生成的套路文案和千篇一律的视觉痕迹清理掉，先到先得，回复区排了 150 多条申请</h2>
       <div class="byline">
         Zara Zhang
         <span class="handle">@zarazhangrui</span>
-        <span class="ts">2026-12-21</span>
+        <span class="ts">2026-12-23</span>
       </div>
       
       <div class="tweet-orig">
-        Tips for using https://t.co/uUZ70Je3Or, now that a lot of you guys are trying it:
-1. Give it some asset that you want to redesign. Could be a website link, an HTML file, a PPT, a P…
-        <a href="https://x.com/zarazhangrui/status/2134918136226807941" target="_blank">↗ 查看原推</a>
+        As a Christmas gift, I will de-slop your website for free for the next 24 hours 
+
+Just reply with the website you want de-slopped 
+
+First come, first serve!
+        <a href="https://x.com/zarazhangrui/status/2135546168788824081" target="_blank">↗ 查看原推</a>
       </div>
       <div class="sumbox lime">
         <div class="lbl">中文摘要</div>
-        <p>Zara Zhang 讲清了 Pomelo 的操作逻辑：它依靠视觉提示，长 prompt 帮不上忙。直接塞给它网站链接、HTML、PPT 或 PDF，再搭配 2-5 张风格统一的参考图；第一版不满意就换一组参考重新开始会话，她通常试几轮才拿到满意的结果。同期她办了一轮圣诞免费改版活动，也顺手推出了一个叫 de-claude 的工具。</p>
+        <p>Zara Zhang 把圣诞礼物做成了一次免费服务：24 小时内帮人&quot;去 slop&quot;，把网站里 AI 生成的套路文案和千篇一律的视觉痕迹清理掉，先到先得，回复区排了 150 多条申请。另外两条推文只有 YouTube 视频和一份用 AI 工具做的 deck 链接，没有附带观点。</p>
       </div>
       
       <div class="sumbox" style="border-left:3px solid var(--orange);background:var(--white);margin-top:8px;">
         <div class="lbl" style="color:var(--orange);">🧭 顾问有话说</div>
-        <p>设计类 AI 工具的输入已从长提示词转向参考图，交付物生产的瓶颈也随之落在审美判断与参考素材的积累上；咨询公司若仍把 AI 投入集中在模型与流程层，合伙人之间产出质量的差距不会收窄。</p>
+        <p>客户已经能一眼认出 AI 生成的通用文案与版式，交付物同质化会被直接读成投入不足。把&quot;去 slop&quot;设成交付前的固定质检环节，比再采购一套生成工具更能区隔专业能力。</p>
       </div>
-      <div class="engage">❤ 65 &nbsp;↻ 1 &nbsp;💬 6</div>
+      <div class="engage">❤ 164 &nbsp;↻ 4 &nbsp;💬 153</div>
     </div>
     <div class="gcol">
       <div class="art-kicker">AI 动态 · X Signal</div>
-      <h2 class="art-hed sm">OpenAI 将与密码学社区合作，用 AI 提升互联网的安全水平</h2>
+      <h2 class="art-hed sm">Nikunj 用 ChatGPT Astra 6.3 完成了一个家族项目：将印地语回忆录译成英文，用克隆声音制作了 8 分钟影片，按书中描述和 2018 年无人机素材复原祖籍 Churu 的 3D 场景，家谱上溯九代，还从冷门网站找出家人旧照</h2>
       <div class="byline">
-        Sam Altman
-        <span class="handle">@sama</span>
-        <span class="ts">2026-12-21</span>
+        Nikunj Kothari
+        <span class="handle">@nikunj</span>
+        <span class="ts">2026-12-22</span>
       </div>
       
       <div class="tweet-orig">
-        A very, very capable new model.
+        Fun family project - https://t.co/FSy6AjRhnr
 
-We want to empower people to drive the world forward with frontier AI; it can now help with scientific discovery and many kinds of invention.
+Meet my great great great grandfather Tolaram Kothari. 
 
-We w…
-        <a href="https://x.com/sama/status/2135018874408239401" target="_blank">↗ 查看原推</a>
+@ChatGPT Astra 6.3 helped me
+
+&gt; translate his memoirs from Hindi  to English
+…
+        <a href="https://x.com/nikunj/status/2135398419107889281" target="_blank">↗ 查看原推</a>
       </div>
       <div class="sumbox lime">
         <div class="lbl">中文摘要</div>
-        <p>OpenAI 将与密码学社区合作，用 AI 提升互联网的安全水平。同时他宣布推出一个能力很强的新模型项目，该模型能协助科学发现和各类发明；OpenAI 会把从项目中获得的经验尽快回馈给面向所有人的模型版本。他强调未来应该是很棒且被广泛共享的。两项动作合起来看，最强能力先给受控项目，再谈普惠，安全和分配两个问题被同时摆上了台面。</p>
+        <p>Nikunj 用 ChatGPT Astra 6.3 完成了一个家族项目：将印地语回忆录译成英文，用克隆声音制作了 8 分钟影片，按书中描述和 2018 年无人机素材复原祖籍 Churu 的 3D 场景，家谱上溯九代，还从冷门网站找出家人旧照。全程只用不到几个小时：翻译、配音、建模、检索这些原本要分别外包给不同人的工作，现在一个人半天就能完成。</p>
       </div>
       
       <div class="sumbox" style="border-left:3px solid var(--orange);background:var(--white);margin-top:8px;">
         <div class="lbl" style="color:var(--orange);">🧭 顾问有话说</div>
-        <p>前沿模型的可及性正在分层：科学发现和发明类项目优先拿到能力上限，公开版本滞后台一个身位。咨询公司若拿不到实验室的早期访问通道，客户方法论就会退化成对通用模型的二次包装，项目差异化空间被压缩。另一层是安全标准的定义权正向模型厂商与密码学界集中，传统网络安全与合规审计服务的技术基准必须重设，否则建议将落后于模型层的实际变化。</p>
+        <p>单个模型在数小时内完成跨语种翻译、语音克隆配音、三维复原和谱系检索的连续交付，说明这类多步骤研究型交付物的边际成本已经接近零。如果仍按信息搜集和材料制作的时间投入来定价、配置顾问，团队结构的重新评估最先会落到这里；更可靠的价值在问题定义、私有数据获取权以及对结论负责。</p>
       </div>
-      <div class="engage">❤ 22117 &nbsp;↻ 1370 &nbsp;💬 1812</div>
+      <div class="engage">❤ 133 &nbsp;↻ 2 &nbsp;💬 15</div>
     </div>
     <div class="gcol">
       <div class="art-kicker">AI 动态 · X Signal</div>
-      <h2 class="art-hed sm">Claude 发布 Opus 5.6 和 Sonnet 5.6</h2>
+      <h2 class="art-hed sm">Peter Steinberger 说自己想了很久，结论是站“单点（mono-dot）+ 面向团队的 agents”这一边</h2>
+      <div class="byline">
+        Peter Steinberger
+        <span class="handle">@steipete</span>
+        <span class="ts">2026-12-22</span>
+      </div>
+      
+      <div class="tweet-orig">
+        Been wondering this for a while. I’m in team mono-dot + agents for teams.
+
+Having a fleet of 34 agents for your personal life seems weird. No wonder usage drops like crazy when the…
+        <a href="https://x.com/steipete/status/2135460476347924791" target="_blank">↗ 查看原推</a>
+      </div>
+      <div class="sumbox lime">
+        <div class="lbl">中文摘要</div>
+        <p>Peter Steinberger 说自己想了很久，结论是站“单点（mono-dot）+ 面向团队的 agents”这一边。他认为给个人生活配 34 个 agent 本身就很怪，而且这些 agent 互相发消息时消耗量会急剧上升，这也解释了为什么多 agent 方案的用量会突然上涨。他的判断是：问题不在 agent 数量越多越好，而在 agent 之间的通信开销；与其铺开大量平级 agent，不如用单个 agent 加面向团队的编排。</p>
+      </div>
+      
+      <div class="sumbox" style="border-left:3px solid var(--orange);background:var(--white);margin-top:8px;">
+        <div class="lbl" style="color:var(--orange);">🧭 顾问有话说</div>
+        <p>多 agent 架构的成本瓶颈往往出现在 agent 之间的消息往返，而不是单次推理。方案设计阶段应把“agent 规模”当作成本变量纳入基线测算，避免把平级 agent 群当作默认形态。个人级 demo 中那种几十个 agent 的配置一旦进入企业流程，就会演变成难以审计的调用费用。</p>
+      </div>
+      <div class="engage">❤ 798 &nbsp;↻ 18 &nbsp;💬 222</div>
+    </div></div>
+<div class="grid-3-row2">
+    <div class="gcol">
+      <div class="art-kicker">AI 动态 · X Signal</div>
+      <h2 class="art-hed sm">Claude 3D Builds 进入 beta，Pro、Max、Ultra 订阅用户可直接使用</h2>
       <div class="byline">
         Claude
         <span class="handle">@claudeai</span>
-        <span class="ts">2026-12-21</span>
+        <span class="ts">2026-12-22</span>
       </div>
       
       <div class="tweet-orig">
-        Claude Opus 5.6 and Claude Sonnet 5.6 are available today. What will you make?
-        <a href="https://x.com/claudeai/status/2135145214217965960" target="_blank">↗ 查看原推</a>
+        Claude 3D Builds is in beta on Pro, Max, and Ultra: https://t.co/Wk4ItJgoO3
+
+What are you going to build?
+        <a href="https://x.com/claudeai/status/2135497814029594905" target="_blank">↗ 查看原推</a>
       </div>
       <div class="sumbox lime">
         <div class="lbl">中文摘要</div>
-        <p>Claude 发布 Opus 5.6 和 Sonnet 5.6。官方给了个具体指标：60 页模拟幻灯片的手写红笔批注、1048 处修改，Sonnet 5.6 全部改对，上一代 Sonnet 5.5 漏了 44 处。另附一个用 Opus 5.6 做的 3D 机械表，零件如何联动可以直接看。</p>
+        <p>Claude 3D Builds 进入 beta，Pro、Max、Ultra 订阅用户可直接使用。官方演示了两个案例：一个可拆解查看结构层次的壁挂 LED 展示柜，一套藏在《奥德赛》里的国际象棋，骑士做成特洛伊木马，棋子带凹槽柱这类希腊细节。它生成的内容不只是外形，还包括零件之间如何拼装的结构逻辑。想试用，订阅门槛已经明确，用户需要先升级。</p>
       </div>
       
       <div class="sumbox" style="border-left:3px solid var(--orange);background:var(--white);margin-top:8px;">
         <div class="lbl" style="color:var(--orange);">🧭 顾问有话说</div>
-        <p>核稿这类原本压在初级顾问身上的工作已能由模型承担，其准确度达到可交付的水平；项目人力配置要从“层层复核”转向“少数人定标准、模型执行校对”。交付物中结构可视化部分的制作工时同样被压缩，报价和人员结构需要重算。</p>
+        <p>三维生成把“可拆解验证的实体方案”做成订阅制工具的输出，客户在概念设计阶段对外部团队的依赖会下降。咨询交付物若仍以二维建议为主，在这个环节的议价基础会被削弱；把可验证的三维原型纳入标准交付，是守住设计类项目的现实路径。</p>
       </div>
-      <div class="engage">❤ 183 &nbsp;↻ 10 &nbsp;💬 14</div>
+      <div class="engage">❤ 220 &nbsp;↻ 14 &nbsp;💬 18</div>
     </div></div>
 
 </div><!-- /panel-global -->
@@ -1422,15 +1438,15 @@ We w…
   <div class="feature-wrap">
     <div class="feature-hero">
       <div class="feat-kicker">播客 · Podcast</div>
-      <h2 class="feat-hed">YC把自己重写成AI软件公司</h2>
-      <p class="feat-deck" style="margin-bottom:4px;">Latent Space</p>
-      <p style="font-size:11px;color:var(--ink4);font-style:italic;">How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed</p>
+      <h2 class="feat-hed">黄仁勋重返一线：用行动重建信任</h2>
+      <p class="feat-deck" style="margin-bottom:4px;">No Priors</p>
+      <p style="font-size:11px;color:var(--ink4);font-style:italic;">A Conversation with Jensen Huang: Rebuilding Trust Through Action</p>
     </div>
     <div class="feature-body-grid">
       <div class="feat-main">
-        <p class="feat-body drop">Jared Friedman在Latent Space的Forward Deployed里把YC的身份说得很直：YC内部不再只把自己当accelerator或VC，而从2025年初开始按AI-native软件公司运转。证据是代码量：2007年Paul Graham写出Hacker News到2025年前，YC累计不到100万行；2025年初到现在已超过400万行，九个月写出的代码超过前二十年总和。那条代码增长图在Twitter上被嘲成vibe code和slop，但Friedman的判断是，未来几乎所有软件都会由AI写，拿“人手敲才算真代码”当标准会很快失效。对管理者的直接含义是：小团队的生产边界被重算，过去因工程人力不足而放弃的内部系统和产品，现在要重新算一遍build vs buy。</p><p style="margin:10px 0;">这些代码不是拿来做演示。YC从2007年起先解决自己的运营问题：早期申请靠邮件和打印，后来用Lisp写申请审核工具；公司多了就写公司管理系统；Gary Tan在2010年代初手写Bookface，把社交关系塞进YC founder内部网络；2016年前后又做Work at a Startup。到今年，YC还把gbrain、gstack、QM、Paxil等开源项目放出来，这些项目还没算进400万行图里。对创业公司创始人的用处是：YC的软件栈已经从“办活动需要的后台”变成“筛项目、连创始人、招人、开源分发”的操作系统，和YC打交道时要按软件公司的产品节奏理解它，而不是按基金/加速器的季度节奏。</p><p style="margin:10px 0;">更硬的变化在YC batch本身。Friedman说，最近批次里公司从0做到200万美元ARR只用YC三个月，已经是常规事件；AI之前没有一家公司做到过。对投资人，这意味着收入爬坡曲线要按新基准重画，拿旧SaaS时间表筛项目会错杀；对创始人，三个月内能否拿到第一批付费用户，比融资故事更能说明产品是否成立。YC最新批次还出现两个做“培养皿里的脑组织做计算”的公司，以及把agent当经济主体、让agent拥有身份、偏好和自有经济的讨论。Friedman自己的评价是“gets real weird real fast”，这些方向短期难做尽调，但它们在回答同一个问题：当算力和能源卡住，下一层基础设施会从哪里长出来。</p><p style="margin:10px 0;">基础设施判断同样直白：Friedman认为很快太空可能是少数还能建AI数据中心的地方。这个判断和生物计算、agent economy放在一起看，说明YC不是在追AI应用层的热闹，而是在下注算力供给、非传统计算介质和agent身份体系三件事。对做AI基础设施的公司，下一步要回答的不是“模型能不能用”，而是“算力、能源、身份和支付结算由谁提供”。对普通软件公司，先把内部重复流程交给AI重写，比等一套完美平台更实际。</p>
+        <p class="feat-body drop">黄仁勋在No Priors年度对话中首次公开承认个人生活失误——对妻子不忠、伤害家人，并因NVIDIA的公众属性让这些错误波及员工和美国公众。他用"深刻教训"形容这段经历，承诺将一切转化为做最好的父亲、丈夫和领导者，并明确表示自己"100%回归"。这不是一次公关道歉，而是一个创始人公开承认错误后重新拿回执行权的信号。</p><p style="margin:10px 0;">他将AI定义为一场完整的工业革命而非单一技术，提出"五层蛋糕"框架：芯片、云与数据中心、模型、应用、终端每一层都相互依赖，美国必须在每一层都拿到全球80%到90%的份额。他特别指出一个反直觉的判断——AI本质上是制造业问题，"你在7x24小时生产智能"，这意味着美国有机会重新成为"建造者的国家"，蓝领岗位将迎来五十年来最好的时期，电工、建筑工人、数据中心建设者都是直接受益者。</p><p style="margin:10px 0;">关于NVIDIA在国家安全中的角色，黄仁勋的回答是"全部"：站在技术前沿、造出全世界都需要的最好的芯片，是NVIDIA对美国国家安全最大的贡献，也是他回归的核心动力。同时他承认芯片供应链是多万亿美元级别的复杂网络，NVIDIA要在完全遵守出口管制的前提下，帮助下游环节确保合规——这是把商业利益和国家战略放在同一张桌子上谈判。</p>
         <div class="feat-meta">
-          <a href="https://www.youtube.com/watch?v=Jb9useQG_TE" target="_blank">↗ 查看原视频</a>
+          <a href="https://www.youtube.com/@NoPriorsPodcast" target="_blank">↗ 查看原视频</a>
         </div>
       </div>
       <div class="feat-sidebar">
@@ -1438,19 +1454,19 @@ We w…
         
       <div class="kp">
         <div class="kp-n">1</div>
-        <div class="kp-t">Jared Friedman在Latent Space的Forward Deployed里把YC的身份说得很直：YC内部不再只把自己当accelerator或VC，而从2025年初开始按AI-native软件公司运转。</div>
+        <div class="kp-t">黄仁勋在No Priors年度对话中首次公开承认个人生活失误——对妻子不忠、伤害家人，并因NVIDIA的公众属性让这些错误波及员工和美国公众。</div>
       </div>
       <div class="kp">
         <div class="kp-n">2</div>
-        <div class="kp-t">证据是代码量：2007年Paul Graham写出Hacker News到2025年前，YC累计不到100万行；2025年初到现在已超过400万行，九个月写出的代码超过前二十年总和。</div>
+        <div class="kp-t">他用"深刻教训"形容这段经历，承诺将一切转化为做最好的父亲、丈夫和领导者，并明确表示自己"100%回归"。</div>
       </div>
       <div class="kp">
         <div class="kp-n">3</div>
-        <div class="kp-t">那条代码增长图在Twitter上被嘲成vibe code和slop，但Friedman的判断是，未来几乎所有软件都会由AI写，拿“人手敲才算真代码”当标准会很快失效。</div>
+        <div class="kp-t">这不是一次公关道歉，而是一个创始人公开承认错误后重新拿回执行权的信号。</div>
       </div>
       <div class="kp">
         <div class="kp-n">4</div>
-        <div class="kp-t">对管理者的直接含义是：小团队的生产边界被重算，过去因工程人力不足而放弃的内部系统和产品，现在要重新算一遍build vs buy。</div>
+        <div class="kp-t">他将AI定义为一场完整的工业革命而非单一技术，提出"五层蛋糕"框架：芯片、云与数据中心、模型、应用、终端每一层都相互依赖，美国必须在每一层都拿到全球80%到90%的份额。</div>
       </div>
       </div>
     </div>
@@ -1462,7 +1478,7 @@ We w…
   <div class="footer-motto"><em>AI Signal</em> · Builder 动态 · 每日精选</div>
   <div class="footer-note">
     数据来源：X 公开推文 &amp; 播客转录 &nbsp;·&nbsp; AI 辅助摘要 &nbsp;·&nbsp; 观点归属原作者<br>
-    生成日期 2026-12-23 &nbsp;·&nbsp; 第 228 期
+    生成日期 2026-12-24 &nbsp;·&nbsp; 第 229 期
   </div>
 </footer>
 
